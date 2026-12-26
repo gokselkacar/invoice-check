@@ -1,0 +1,426 @@
+{
+ "model": "claude-sonnet-5-6",
+ "asked_once": true,
+ "answers": [
+  {
+   "case_id": "C01",
+   "reason": "Items, quantity, price, tax and total match; delivered Friday, November 20. The bakery agreed the $35.00 rush freight in writing. Bank account matches; no earlier payment.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Items, quantity, price, tax and total match; delivered Friday, November 20. The bakery agreed the $35.00 rush freight in writing. Bank account matches; no earlier payment.\", \"decision\": \"pay\"}",
+   "input": 1495,
+   "output": 274,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3481
+  },
+  {
+   "case_id": "C02",
+   "reason": "Delivery note shows ordered code TC-4301, 25 bags received, matching the supplier's relabelling notice. Price, freight, tax and total are correct, bank account matches, and it isn't already paid.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Delivery note shows ordered code TC-4301, 25 bags received, matching the supplier's relabelling notice. Price, freight, tax and total are correct, bank account matches, and it isn't already paid.\", \"decision\": \"pay\"}",
+   "input": 1648,
+   "output": 511,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 5352
+  },
+  {
+   "case_id": "C03",
+   "reason": "Bag matches order QP-3505, confirmed by delivery note; quantity, price, tax, total and bank account all check out. Freight is zero and this invoice hasn't been paid.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Bag matches order QP-3505, confirmed by delivery note; quantity, price, tax, total and bank account all check out. Freight is zero and this invoice hasn't been paid.\", \"decision\": \"pay\"}",
+   "input": 1511,
+   "output": 133,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2656
+  },
+  {
+   "case_id": "C04",
+   "reason": "Lines, quantities and prices match the order and delivery note; totals and tax are correct; freight and bank account match; no prior payment for this order.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Lines, quantities and prices match the order and delivery note; totals and tax are correct; freight and bank account match; no prior payment for this order.\", \"decision\": \"pay\"}",
+   "input": 2104,
+   "output": 182,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2833
+  },
+  {
+   "case_id": "C05",
+   "reason": "Order PO-6116 is for bread flour, but cake flour was delivered and billed. No written agreement to the substitution; supplier must correct it.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Order PO-6116 is for bread flour, but cake flour was delivered and billed. No written agreement to the substitution; supplier must correct it.\", \"decision\": \"hold\"}",
+   "input": 1474,
+   "output": 121,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 4904
+  },
+  {
+   "case_id": "C06",
+   "reason": "Invoice bank account ends 7719, but 6284 is on file; the note asks to switch. Someone must verify this with the supplier through a known contact. Order, delivery and totals match.",
+   "decision": "ask",
+   "raw": "{\"reason\": \"Invoice bank account ends 7719, but 6284 is on file; the note asks to switch. Someone must verify this with the supplier through a known contact. Order, delivery and totals match.\", \"decision\": \"ask\"}",
+   "input": 1416,
+   "output": 133,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 4592
+  },
+  {
+   "case_id": "C07",
+   "reason": "Invoice bills 12 cartons, but DN-07170 shows 3 crushed and sent back, so only 9 were kept. Supplier must correct the invoice or credit 3 cartons.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 12 cartons, but DN-07170 shows 3 crushed and sent back, so only 9 were kept. Supplier must correct the invoice or credit 3 cartons.\", \"decision\": \"hold\"}",
+   "input": 1538,
+   "output": 196,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 4770
+  },
+  {
+   "case_id": "C08",
+   "reason": "Invoice bills 720 boards, but only 600 (30 packs of 20) were ordered and delivered. Correct total should be $584.55, not $701.46.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 720 boards, but only 600 (30 packs of 20) were ordered and delivered. Correct total should be $584.55, not $701.46.\", \"decision\": \"hold\"}",
+   "input": 1529,
+   "output": 225,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3139
+  },
+  {
+   "case_id": "C09",
+   "reason": "Invoice S1-88130 for PO-6127, $345.32, already appears as paid on 2026-11-14. Paying again would duplicate it.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice S1-88130 for PO-6127, $345.32, already appears as paid on 2026-11-14. Paying again would duplicate it.\", \"decision\": \"hold\"}",
+   "input": 1532,
+   "output": 122,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3501
+  },
+  {
+   "case_id": "C10",
+   "reason": "Already paid: S3-58796 covered PO-6132 for $403.66 on 2026-11-21. Only one delivery of 33 boxes exists, so S3-58796-A bills the same goods again.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Already paid: S3-58796 covered PO-6132 for $403.66 on 2026-11-21. Only one delivery of 33 boxes exists, so S3-58796-A bills the same goods again.\", \"decision\": \"hold\"}",
+   "input": 1569,
+   "output": 191,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3821
+  },
+  {
+   "case_id": "C11",
+   "reason": "Order of 40 boxes arrived in two loads of 20. S4-13079 paid for one; this bills the other. Price, tax, freight and bank account match.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Order of 40 boxes arrived in two loads of 20. S4-13079 paid for one; this bills the other. Price, tax, freight and bank account match.\", \"decision\": \"pay\"}",
+   "input": 1584,
+   "output": 224,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3623
+  },
+  {
+   "case_id": "C12",
+   "reason": "Invoice bank account ends 2093, but 3057 is on file. Someone must verify the change using known supplier contacts, not the invoice note. Order, delivery and amounts otherwise match.",
+   "decision": "ask",
+   "raw": "{\"reason\": \"Invoice bank account ends 2093, but 3057 is on file. Someone must verify the change using known supplier contacts, not the invoice note. Order, delivery and amounts otherwise match.\", \"decision\": \"ask\"}",
+   "input": 1605,
+   "output": 136,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2738
+  },
+  {
+   "case_id": "C13",
+   "reason": "Invoice bills 60 cartons, but the only delivery note shows 24 received, with 36 to follow. Supplier should correct it or bill the rest after delivery.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 60 cartons, but the only delivery note shows 24 received, with 36 to follow. Supplier should correct it or bill the rest after delivery.\", \"decision\": \"hold\"}",
+   "input": 1492,
+   "output": 352,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3792
+  },
+  {
+   "case_id": "C14",
+   "reason": "Invoice bills the 22 bags delivered at the ordered price; arithmetic and tax are correct, freight is zero, bank account matches, and it isn't already paid. The remaining 18 bags are not billed.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Invoice bills the 22 bags delivered at the ordered price; arithmetic and tax are correct, freight is zero, bank account matches, and it isn't already paid. The remaining 18 bags are not billed.\", \"decision\": \"pay\"}",
+   "input": 1497,
+   "output": 211,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2790
+  },
+  {
+   "case_id": "C15",
+   "reason": "The order says to take the $85.00 cracked-tray credit off this invoice, but no credit appears. Supplier should reissue it with the credit deducted.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"The order says to take the $85.00 cracked-tray credit off this invoice, but no credit appears. Supplier should reissue it with the credit deducted.\", \"decision\": \"hold\"}",
+   "input": 1407,
+   "output": 299,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3345
+  },
+  {
+   "case_id": "C16",
+   "reason": "Invoice charges $48.00 freight, but the order agreed $0.00 and no message approves it. Goods, prices, tax and bank account match.",
+   "decision": "ask",
+   "raw": "{\"reason\": \"Invoice charges $48.00 freight, but the order agreed $0.00 and no message approves it. Goods, prices, tax and bank account match.\", \"decision\": \"ask\"}",
+   "input": 1388,
+   "output": 204,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2745
+  },
+  {
+   "case_id": "C17",
+   "reason": "Invoice charges $94.00 per bag, but the order says $86.50. No written agreement to the new price appears; the supplier's note alone isn't enough. Supplier must correct it.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice charges $94.00 per bag, but the order says $86.50. No written agreement to the new price appears; the supplier's note alone isn't enough. Supplier must correct it.\", \"decision\": \"hold\"}",
+   "input": 1499,
+   "output": 133,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2135
+  },
+  {
+   "case_id": "C18",
+   "reason": "Invoice bills 23 bags, but only 20 were ordered. Delivery shows 23 arrived, yet nothing shows the bakery agreed in writing to buy the extra 3. Supplier should correct it.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 23 bags, but only 20 were ordered. Delivery shows 23 arrived, yet nothing shows the bakery agreed in writing to buy the extra 3. Supplier should correct it.\", \"decision\": \"hold\"}",
+   "input": 1493,
+   "output": 379,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3729
+  },
+  {
+   "case_id": "C19",
+   "reason": "Quantity, price, freight and bank account match; two delivery notes total 24 cartons; arithmetic and tax are correct; no earlier payment for this order.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Quantity, price, freight and bank account match; two delivery notes total 24 cartons; arithmetic and tax are correct; no earlier payment for this order.\", \"decision\": \"pay\"}",
+   "input": 1568,
+   "output": 231,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2837
+  },
+  {
+   "case_id": "C20",
+   "reason": "Invoice bills 26 packs of yeast, but only 20 were ordered and delivered. No written agreement covers the extra 6. Supplier must correct the invoice.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 26 packs of yeast, but only 20 were ordered and delivered. No written agreement covers the extra 6. Supplier must correct the invoice.\", \"decision\": \"hold\"}",
+   "input": 1484,
+   "output": 129,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2137
+  },
+  {
+   "case_id": "C21",
+   "reason": "Price rise to $21.40 agreed in writing; 28 bags delivered; arithmetic, tax, freight and bank account all match; not previously paid.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Price rise to $21.40 agreed in writing; 28 bags delivered; arithmetic, tax, freight and bank account all match; not previously paid.\", \"decision\": \"pay\"}",
+   "input": 1597,
+   "output": 124,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2994
+  },
+  {
+   "case_id": "C22",
+   "reason": "96 pieces equals the 8 boxes ordered and delivered. Unit price rounding adds $0.35 including tax, within tolerance. Bank account, freight and tax match; not previously paid.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"96 pieces equals the 8 boxes ordered and delivered. Unit price rounding adds $0.35 including tax, within tolerance. Bank account, freight and tax match; not previously paid.\", \"decision\": \"pay\"}",
+   "input": 1389,
+   "output": 261,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3308
+  },
+  {
+   "case_id": "C23",
+   "reason": "There is no delivery note, so receipt of the 16 boxes of chocolate cannot be confirmed. Someone needs to check whether the goods arrived.",
+   "decision": "ask",
+   "raw": "{\"reason\": \"There is no delivery note, so receipt of the 16 boxes of chocolate cannot be confirmed. Someone needs to check whether the goods arrived.\", \"decision\": \"ask\"}",
+   "input": 1406,
+   "output": 124,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2449
+  },
+  {
+   "case_id": "C24",
+   "reason": "Tax is wrong: 8.25% of $732.80 is $60.46, not $67.78. Total should be $793.26, not $800.58. Supplier must correct the invoice.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Tax is wrong: 8.25% of $732.80 is $60.46, not $67.78. Total should be $793.26, not $800.58. Supplier must correct the invoice.\", \"decision\": \"hold\"}",
+   "input": 1585,
+   "output": 227,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2750
+  },
+  {
+   "case_id": "C25",
+   "reason": "120 pieces equals the 10 boxes ordered and delivered; $2.25 each matches $27 per box. Tax, total, freight and bank account are correct, with no prior payment.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"120 pieces equals the 10 boxes ordered and delivered; $2.25 each matches $27 per box. Tax, total, freight and bank account are correct, with no prior payment.\", \"decision\": \"pay\"}",
+   "input": 1401,
+   "output": 199,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2703
+  },
+  {
+   "case_id": "C26",
+   "reason": "Invoice charges $20.90 per bag, but the bakery agreed to that only for orders from January 1. This November order should be $18.80. Supplier must correct it.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice charges $20.90 per bag, but the bakery agreed to that only for orders from January 1. This November order should be $18.80. Supplier must correct it.\", \"decision\": \"hold\"}",
+   "input": 1607,
+   "output": 127,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2592
+  },
+  {
+   "case_id": "C27",
+   "reason": "Delivery note shows 2-ply was sent, but the invoice charges 3-ply at $38.00. The bakery agreed in writing to 2-ply at $31.00; supplier must reissue.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Delivery note shows 2-ply was sent, but the invoice charges 3-ply at $38.00. The bakery agreed in writing to 2-ply at $31.00; supplier must reissue.\", \"decision\": \"hold\"}",
+   "input": 1627,
+   "output": 205,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3444
+  },
+  {
+   "case_id": "C28",
+   "reason": "Invoice bills 40 bundles of cake boxes, but delivery note DN-28167 shows only 36 received. Supplier must correct the invoice to the delivered quantity.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice bills 40 bundles of cake boxes, but delivery note DN-28167 shows only 36 received. Supplier must correct the invoice to the delivered quantity.\", \"decision\": \"hold\"}",
+   "input": 1526,
+   "output": 132,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 2398
+  },
+  {
+   "case_id": "C29",
+   "reason": "Quantities, prices, tax and total match the order and delivery note. Freight is zero, bank account matches, and no earlier payment exists for this order.",
+   "decision": "pay",
+   "raw": "{\"reason\": \"Quantities, prices, tax and total match the order and delivery note. Freight is zero, bank account matches, and no earlier payment exists for this order.\", \"decision\": \"pay\"}",
+   "input": 1945,
+   "output": 215,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 4511
+  },
+  {
+   "case_id": "C30",
+   "reason": "Invoice charges $16.20 per loaf pan, but the order says $14.20, with no written agreement to the change. Supplier must correct the price and tax.",
+   "decision": "hold",
+   "raw": "{\"reason\": \"Invoice charges $16.20 per loaf pan, but the order says $14.20, with no written agreement to the change. Supplier must correct the price and tax.\", \"decision\": \"hold\"}",
+   "input": 1397,
+   "output": 124,
+   "usd": 0,
+   "served": [
+    "claude-sonnet-5-6"
+   ],
+   "model": "claude-sonnet-5-6",
+   "ms": 3702
+  }
+ ]
+}

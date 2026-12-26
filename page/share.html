@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<!-- The sharing picture, 1200 by 630. page/share_image.py turns it into share.png. -->
+<meta charset="utf-8"><title>Sharing picture</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;background:#6f1230;color:#fff5ea;padding:54px 64px 0;font-family:"Gill Sans","Gill Sans MT","Gill Sans Nova",Calibri,"Trebuchet MS",sans-serif}
+.name{font-size:30px;font-weight:600;color:#f6d9d6}
+h1{font-size:88px;font-weight:600;line-height:1.02;letter-spacing:-.025em;margin-top:26px}
+.x{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,3fr);margin-top:62px;align-items:end}
+.b{display:grid;gap:12px;padding-bottom:16px}
+.k{grid-template-columns:repeat(9,1fr);padding-right:24px}
+.c{grid-template-columns:repeat(3,1fr);padding-left:32px}
+.b svg{display:block;width:100%;overflow:visible}
+.c svg:nth-child(1){transform:rotate(-5deg)}.c svg:nth-child(2){transform:rotate(3deg)}.c svg:nth-child(3){transform:rotate(-2deg)}
+.bill{background:#fff5ea;color:#2e0f19;height:104px;display:flex;align-items:center;padding:0 28px;font-size:42px;font-weight:600}
+.bill+.bill{color:#9c1035;border-left:4px dashed #6f1230;font-size:29px;padding:0 0 0 20px;white-space:nowrap}
+</style>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="box" viewBox="0 0 96 82"><path fill="#f6e3ca" d="M15 4h66l13 20H2z"/><path fill="#e6c9a6" d="M2 24h92v56H2z"/><path fill="#c79f74" d="M43 4h10l3 20v15H40V24z"/><path fill="none" stroke="#8b5f3d" stroke-width="1.5" d="M2 24h92"/><path fill="#fff5ea" d="M64 56h20v14H64z"/></symbol>
+  <symbol id="crushed" viewBox="0 0 96 82"><path fill="#f6e3ca" d="m4 45 14-17 19 6 13-9 16 12 17-7 11 17-13 9-17-8-15 9-17-10-12 7z"/><path fill="#d9b88f" d="m4 45 16 9 12-7 17 10 15-9 17 8 13-9-5 33H9z"/><path fill="#c79f74" d="m43 30 7-5 7 5-3 24-5 3-6-4z"/><path fill="none" stroke="#8b5f3d" stroke-width="1.6" stroke-linejoin="round" d="m4 45 16 9 12-7 17 10 15-9 17 8 13-9M20 54l7 15-6 11M64 48l-6 17 9 15M81 56l-7 11"/></symbol>
+</svg>
+<p class="name">Does this invoice match?</p>
+<h1>Three cartons went back.<br>The bill still says 12.</h1>
+<div class="x"><div class="b k"><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg><svg viewBox="0 0 96 82"><use href="#box"/></svg></div><div class="b c"><svg viewBox="0 0 96 82"><use href="#crushed"/></svg><svg viewBox="0 0 96 82"><use href="#crushed"/></svg><svg viewBox="0 0 96 82"><use href="#crushed"/></svg></div><p class="bill">The bill charges for all 12</p><p class="bill">$151.01 too much</p></div>
+</html>

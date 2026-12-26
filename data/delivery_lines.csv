@@ -1,0 +1,37 @@
+delivery_no,line_no,item_code,description,quantity,unit
+DN-01130,1,DK-5350,Kitchen timer,15,piece
+DN-02124,1,TC-4301,"Softener granules, 10 kg",25,bag
+DN-03177,1,QP-3505,"Brown paper bag with handle, M",18,carton
+DN-04182,1,TC-4102,"Dish soap, 5 L",5,bottle
+DN-04182,2,TC-4155,"Microfibre cloth, pack of 10",9,pack
+DN-04182,3,TC-4160,"Surface spray, 750 ml",10,bottle
+DN-04182,4,TC-4171,Bottle brush,6,piece
+DN-05172,1,,"Cake flour, 25 kg",25,bag
+DN-06110,1,DK-5402,"Dough tub with lid, 12 L",48,piece
+DN-07170,1,HP-1245,"Takeaway box, large",12,carton
+DN-08150,1,HP-1410,"Cake board, 10 in",30,pack of 20
+DN-09119,1,HP-1301,"Kitchen foil, 100 m",20,roll
+DN-10150,1,TC-4205,"Food gloves, medium",33,box
+DN-11178,1,QP-3410,"Receipt roll, 80 mm",20,box
+DN-11211,1,QP-3410,"Receipt roll, 80 mm",20,box
+DN-12118,1,TC-4410,"Floor cleaner, 5 L",34,bottle
+DN-13114,1,QP-3302,"Dinner napkin, white",24,carton
+DN-14164,1,OD-2040,"Cane sugar, 10 kg",22,bag
+DN-15182,1,DK-5500,"Cooling rack, large",28,piece
+DN-16171,1,DK-5310,"Baking sheet, full size",24,piece
+DN-17181,1,OD-2110,"Almond flour, 10 kg",14,bag
+DN-18151,1,OD-2093,"Sunflower seeds, 5 kg",23,bag
+DN-19136,1,QP-3204,"Hand towel, folded",14,carton
+DN-19290,1,QP-3204,"Hand towel, folded",10,carton
+DN-20128,1,OD-2077,"Dried yeast, 500 g",20,pack
+DN-21125,1,OD-2015,"Rye flour, 25 kg",28,bag
+DN-22132,1,DK-5230,"Enamel mug, white",8,box of 12
+DN-24112,1,TC-4120,"Oven degreaser, 5 L",32,bottle
+DN-25155,1,DK-5201,"Preserving jar, 500 ml",10,box of 12
+DN-26127,1,OD-2050,"Rolled oats, 20 kg",36,bag
+DN-27158,1,QP-3310,"Napkin, white, 3-ply",20,carton
+DN-28167,1,HP-1220,"Cake box, 10 in",36,bundle
+DN-29185,1,HP-1108,"Paper hot cup, 12 oz",8,sleeve
+DN-29185,2,HP-1131,"Cup lid, black",11,sleeve
+DN-29185,3,HP-1190,"Cup carrier, 4 cup",150,piece
+DN-30142,1,DK-5102,"Loaf pan, 2 lb",45,piece

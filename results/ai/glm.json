@@ -1,0 +1,456 @@
+{
+ "model": "z-ai/glm-5.3-flash",
+ "asked_once": true,
+ "answers": [
+  {
+   "case_id": "C01",
+   "decision": "pay",
+   "reason": "Items, quantity, price and delivery match; bank account matches; tax and total are correct. The $35.00 freight exceeds the order's $0.00 but the bakery agreed to it in writing on 11/14.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Items, quantity, price and delivery match; bank account matches; tax and total are correct. The $35.00 freight exceeds the order's $0.00 but the bakery agreed to it in writing on 11/14.\"}",
+   "input": 618,
+   "output": 142,
+   "usd": 0.00013714,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1751
+  },
+  {
+   "case_id": "C02",
+   "decision": "hold",
+   "reason": "The invoice bills 'softener granules' but the order was for dishwasher salt (TC-4301). The supplier's message claims it's the same product, but the bakery never agreed to the change in writing.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"The invoice bills 'softener granules' but the order was for dishwasher salt (TC-4301). The supplier's message claims it's the same product, but the bakery never agreed to the change in writing.\" }",
+   "input": 754,
+   "output": 67,
+   "usd": 0.00012482,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1428
+  },
+  {
+   "case_id": "C03",
+   "decision": "pay",
+   "reason": "Item, quantity, and price match the PO; the delivery note confirms receipt and explains the name difference. Bank account matches, freight is $0.00 as agreed, and tax $61.48 equals 8.25% of $745.20. Not previously paid.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Item, quantity, and price match the PO; the delivery note confirms receipt and explains the name difference. Bank account matches, freight is $0.00 as agreed, and tax $61.48 equals 8.25% of $745.20. Not previously paid.\" }",
+   "input": 640,
+   "output": 110,
+   "usd": 0.0001272,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1749
+  },
+  {
+   "case_id": "C04",
+   "decision": "pay",
+   "reason": "All invoice lines match the order and delivery note; subtotal is correct; tax at 8.25% ($208.06 × 8.25% = $17.17) is right; freight $0.00 matches the agreement; bank account ending 3057 is on file; not previously paid.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"All invoice lines match the order and delivery note; subtotal is correct; tax at 8.25% ($208.06 × 8.25% = $17.17) is right; freight $0.00 matches the agreement; bank account ending 3057 is on file; not previously paid.\" }",
+   "input": 1100,
+   "output": 77,
+   "usd": 0.0001738,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1339
+  },
+  {
+   "case_id": "C05",
+   "decision": "hold",
+   "reason": "The order was for bread flour, but the invoice and delivery note show cake flour — a changed product with no written agreement. Bank account matches, freight is fine, so the wrong product requires the supplier to correct the invoice.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"The order was for bread flour, but the invoice and delivery note show cake flour — a changed product with no written agreement. Bank account matches, freight is fine, so the wrong product requires the supplier to correct the invoice.\"}",
+   "input": 613,
+   "output": 75,
+   "usd": 0.00010969,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1456
+  },
+  {
+   "case_id": "C06",
+   "decision": "ask",
+   "reason": "The invoice's bank account (7719) doesn't match the one on file (6284), and its note claims a 'new bank account' — a change with no written bakery agreement. Per rules, bank mismatch requires investigation.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"The invoice's bank account (7719) doesn't match the one on file (6284), and its note claims a 'new bank account' — a change with no written bakery agreement. Per rules, bank mismatch requires investigation.\" }",
+   "input": 570,
+   "output": 63,
+   "usd": 9.93e-05,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1374
+  },
+  {
+   "case_id": "C07",
+   "decision": "hold",
+   "reason": "Invoice bills all 12 cartons, but the delivery note says 3 cartons were crushed and returned, so the bakery did not receive what is being charged. The supplier must correct the invoice.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice bills all 12 cartons, but the delivery note says 3 cartons were crushed and returned, so the bakery did not receive what is being charged. The supplier must correct the invoice.\"}",
+   "input": 675,
+   "output": 79,
+   "usd": 0.00011935,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1475
+  },
+  {
+   "case_id": "C08",
+   "decision": "hold",
+   "reason": "The order was 30 packs of 20 (600 pieces), but the invoice bills 720 pieces at $0.90, totaling $648.00 instead of $540.00 for 30 packs. This overcharge was not agreed to in writing, so the supplier must correct the invoice.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"The order was 30 packs of 20 (600 pieces), but the invoice bills 720 pieces at $0.90, totaling $648.00 instead of $540.00 for 30 packs. This overcharge was not agreed to in writing, so the supplier must correct the invoice.\" }",
+   "input": 670,
+   "output": 142,
+   "usd": 0.0001439,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 2935
+  },
+  {
+   "case_id": "C09",
+   "decision": "hold",
+   "reason": "Invoice S1-88130 was already paid on 2026-11-14, so paying again would be a duplicate. All other details match the order, delivery note, tax rate, and bank account.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice S1-88130 was already paid on 2026-11-14, so paying again would be a duplicate. All other details match the order, delivery note, tax rate, and bank account.\" }",
+   "input": 664,
+   "output": 58,
+   "usd": 0.00010952,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1820
+  },
+  {
+   "case_id": "C10",
+   "decision": "hold",
+   "reason": "This invoice duplicates S3-58796 for PO-6132, which was already paid in full ($403.66) on 2026-11-21. It is a repeat billing, not a corrected invoice, so the supplier must withdraw it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"This invoice duplicates S3-58796 for PO-6132, which was already paid in full ($403.66) on 2026-11-21. It is a repeat billing, not a corrected invoice, so the supplier must withdraw it.\" }",
+   "input": 698,
+   "output": 88,
+   "usd": 0.00012594,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 2083
+  },
+  {
+   "case_id": "C11",
+   "decision": "hold",
+   "reason": "This invoice (PO-6133, $676.56) was already paid as invoice S4-13079 on 2026-11-19. Both delivery notes confirm the goods arrived, so billing again is a duplicate, and the supplier must correct it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"This invoice (PO-6133, $676.56) was already paid as invoice S4-13079 on 2026-11-19. Both delivery notes confirm the goods arrived, so billing again is a duplicate, and the supplier must correct it.\" }",
+   "input": 698,
+   "output": 115,
+   "usd": 0.00013674,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1999
+  },
+  {
+   "case_id": "C12",
+   "decision": "ask",
+   "reason": "The invoice's bank account (2093) does not match the one on file (3057), and the invoice's note is not proof of a valid change. Someone must verify the new account before paying.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"The invoice's bank account (2093) does not match the one on file (3057), and the invoice's note is not proof of a valid change. Someone must verify the new account before paying.\" }",
+   "input": 725,
+   "output": 56,
+   "usd": 0.00011665,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1015
+  },
+  {
+   "case_id": "C13",
+   "decision": "hold",
+   "reason": "Delivery note shows only 24 cartons received with 36 to follow, but the invoice charges for all 60. Bank account, prices, and freight are correct, but the invoice bills for goods not yet delivered.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Delivery note shows only 24 cartons received with 36 to follow, but the invoice charges for all 60. Bank account, prices, and freight are correct, but the invoice bills for goods not yet delivered.\" }",
+   "input": 636,
+   "output": 134,
+   "usd": 0.00013628,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1969
+  },
+  {
+   "case_id": "C14",
+   "decision": "pay",
+   "reason": "Order of 40 bags was partially delivered: 22 bags per the delivery note, and the invoice correctly bills only those 22 at the agreed price with correct tax. Bank account matches, freight is as agreed, no changes involved.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Order of 40 bags was partially delivered: 22 bags per the delivery note, and the invoice correctly bills only those 22 at the agreed price with correct tax. Bank account matches, freight is as agreed, no changes involved.\"}",
+   "input": 631,
+   "output": 88,
+   "usd": 0.00011723,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1719
+  },
+  {
+   "case_id": "C15",
+   "decision": "hold",
+   "reason": "The order states in writing to take an $85.00 credit for cracked trays off this invoice, but the invoice charges the full $670.60 with no credit. Tax and bank account are fine; the invoice overcharges by the unapplied $85.00.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"The order states in writing to take an $85.00 credit for cracked trays off this invoice, but the invoice charges the full $670.60 with no credit. Tax and bank account are fine; the invoice overcharges by the unapplied $85.00.\"}",
+   "input": 554,
+   "output": 250,
+   "usd": 0.00017202,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 3378
+  },
+  {
+   "case_id": "C16",
+   "decision": "ask",
+   "reason": "Freight is $48.00 but the order agreed to $0.00, and no written agreement to the change is shown, so the charge must be checked before deciding.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"Freight is $48.00 but the order agreed to $0.00, and no written agreement to the change is shown, so the charge must be checked before deciding.\" }",
+   "input": 545,
+   "output": 70,
+   "usd": 9.885e-05,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 2482
+  },
+  {
+   "case_id": "C17",
+   "decision": "ask",
+   "reason": "Invoice price is $94.00 vs agreed $86.50; supplier's note alone isn't written agreement, so someone must confirm the change.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"Invoice price is $94.00 vs agreed $86.50; supplier's note alone isn't written agreement, so someone must confirm the change.\" }",
+   "input": 638,
+   "output": 44,
+   "usd": 0.00010054,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1307
+  },
+  {
+   "case_id": "C18",
+   "decision": "hold",
+   "reason": "Invoice bills 23 bags but the PO ordered only 20; no written agreement to the quantity change is provided, so the extra 3 bags ($52.20) are not payable.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice bills 23 bags but the PO ordered only 20; no written agreement to the quantity change is provided, so the extra 3 bags ($52.20) are not payable.\" }",
+   "input": 622,
+   "output": 102,
+   "usd": 0.00012166,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1681
+  },
+  {
+   "case_id": "C19",
+   "decision": "pay",
+   "reason": "Invoice matches the order: 24 cartons delivered (14 + 10), correct price and freight, tax computes correctly ($642 × 8.25% = $52.97), bank account matches, and it hasn't been paid.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches the order: 24 cartons delivered (14 + 10), correct price and freight, tax computes correctly ($642 × 8.25% = $52.97), bank account matches, and it hasn't been paid.\" }",
+   "input": 688,
+   "output": 103,
+   "usd": 0.00013064,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1388
+  },
+  {
+   "case_id": "C20",
+   "decision": "hold",
+   "reason": "Invoice bills 26 packs but the PO and delivery note both show 20 packs; the extra 6 packs ($48.90) were not ordered or received, so the invoice is wrong and the supplier must correct it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice bills 26 packs but the PO and delivery note both show 20 packs; the extra 6 packs ($48.90) were not ordered or received, so the invoice is wrong and the supplier must correct it.\" }",
+   "input": 622,
+   "output": 72,
+   "usd": 0.00010966,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1129
+  },
+  {
+   "case_id": "C21",
+   "decision": "pay",
+   "reason": "Bank account matches, delivery note received for all 28 bags, freight as agreed ($0). The price change to $21.40 was agreed in writing by both sides, so the invoice total is correct.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Bank account matches, delivery note received for all 28 bags, freight as agreed ($0). The price change to $21.40 was agreed in writing by both sides, so the invoice total is correct.\" }",
+   "input": 711,
+   "output": 103,
+   "usd": 0.00013363,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1631
+  },
+  {
+   "case_id": "C22",
+   "decision": "pay",
+   "reason": "Invoice matches: 96 mugs = 8 boxes of 12; $400.32 is within $1.00 of the agreed $400.00 (rounding), tax 8.25% is correct, freight is $0 as agreed, bank account matches, and delivery note confirms receipt.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches: 96 mugs = 8 boxes of 12; $400.32 is within $1.00 of the agreed $400.00 (rounding), tax 8.25% is correct, freight is $0 as agreed, bank account matches, and delivery note confirms receipt.\" }",
+   "input": 547,
+   "output": 148,
+   "usd": 0.00013031,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1762
+  },
+  {
+   "case_id": "C23",
+   "decision": "ask",
+   "reason": "There is no delivery note, so receipt of the 16 boxes of chocolate cannot be confirmed. Bank account matches, prices and freight match the order, and the invoice is not a duplicate.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"There is no delivery note, so receipt of the 16 boxes of chocolate cannot be confirmed. Bank account matches, prices and freight match the order, and the invoice is not a duplicate.\" }",
+   "input": 560,
+   "output": 58,
+   "usd": 9.6e-05,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 958
+  },
+  {
+   "case_id": "C24",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery (32 bottles at $22.90), freight $0.00 as agreed, bank account matches 3057, tax at 8.25% is correct ($67.78), and it hasn't been paid. Everything is right.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Invoice matches order and delivery (32 bottles at $22.90), freight $0.00 as agreed, bank account matches 3057, tax at 8.25% is correct ($67.78), and it hasn't been paid. Everything is right.\"}",
+   "input": 718,
+   "output": 64,
+   "usd": 0.00011894,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1267
+  },
+  {
+   "case_id": "C25",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery: 10 boxes of 12 at $27.00 per box equals $2.25 per jar. Tax at 8.25% is $22.275, within rounding tolerance. Freight and bank account match; nothing already paid.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches order and delivery: 10 boxes of 12 at $27.00 per box equals $2.25 per jar. Tax at 8.25% is $22.275, within rounding tolerance. Freight and bank account match; nothing already paid.\" }",
+   "input": 549,
+   "output": 135,
+   "usd": 0.00012537,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1907
+  },
+  {
+   "case_id": "C26",
+   "decision": "hold",
+   "reason": "Invoice charges $20.90 per bag, but the PO and bakery's message confirm the agreed price is $18.80 for this order. The supplier's claimed price change was never agreed in writing, so the $68.40 overcharge is invalid.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice charges $20.90 per bag, but the PO and bakery's message confirm the agreed price is $18.80 for this order. The supplier's claimed price change was never agreed in writing, so the $68.40 overcharge is invalid.\" }",
+   "input": 715,
+   "output": 111,
+   "usd": 0.00013735,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1758
+  },
+  {
+   "case_id": "C27",
+   "decision": "hold",
+   "reason": "Bakery agreed in writing to substitute 2-ply at $31.00 per carton, but the invoice bills the original $38.00 price. Delivery note exists, bank account matches, and freight matches, so the only issue is the unagreed price.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Bakery agreed in writing to substitute 2-ply at $31.00 per carton, but the invoice bills the original $38.00 price. Delivery note exists, bank account matches, and freight matches, so the only issue is the unagreed price.\"}",
+   "input": 746,
+   "output": 116,
+   "usd": 0.00014338,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1914
+  },
+  {
+   "case_id": "C28",
+   "decision": "hold",
+   "reason": "The invoice bills 40 bundles, but the delivery note shows only 36 were received. No signed change supports the extra quantity, and the bank account matches. The invoice overstates what was received.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"The invoice bills 40 bundles, but the delivery note shows only 36 were received. No signed change supports the extra quantity, and the bank account matches. The invoice overstates what was received.\" }",
+   "input": 661,
+   "output": 69,
+   "usd": 0.00011353,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1434
+  },
+  {
+   "case_id": "C29",
+   "decision": "pay",
+   "reason": "Invoice matches the order and delivery note on items, quantities and prices; bank account ending 4410 matches; freight is $0 as agreed; tax at 8.25% is correct; no changes or duplicate payments.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches the order and delivery note on items, quantities and prices; bank account ending 4410 matches; freight is $0 as agreed; tax at 8.25% is correct; no changes or duplicate payments.\" }",
+   "input": 967,
+   "output": 99,
+   "usd": 0.00016531,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1434
+  },
+  {
+   "case_id": "C30",
+   "decision": "hold",
+   "reason": "Unit price billed $16.20 vs agreed $14.20 (PO-6190), a $90 overcharge with no written agreement to the change. Bank account, delivery note and freight are fine.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Unit price billed $16.20 vs agreed $14.20 (PO-6190), a $90 overcharge with no written agreement to the change. Bank account, delivery note and freight are fine.\"}",
+   "input": 548,
+   "output": 56,
+   "usd": 9.364e-05,
+   "served": [
+    "z-ai/glm-5.3-flash",
+    "InferenceNet"
+   ],
+   "model": "z-ai/glm-5.3-flash",
+   "ms": 1032
+  }
+ ]
+}

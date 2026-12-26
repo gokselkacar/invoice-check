@@ -1,0 +1,451 @@
+{
+  "method": "plain rules, then notes to a person, no AI",
+  "rules": [
+    {
+      "id": "R01",
+      "decision": "ask",
+      "title": "The bank account is not the one on file"
+    },
+    {
+      "id": "R02",
+      "decision": "ask",
+      "title": "There is no delivery note"
+    },
+    {
+      "id": "R03",
+      "decision": "ask",
+      "title": "Freight is more than the order allows"
+    },
+    {
+      "id": "R04",
+      "decision": "hold",
+      "title": "It looks like an invoice that was already paid"
+    },
+    {
+      "id": "R05",
+      "decision": "hold",
+      "title": "An item on the invoice is not on the order"
+    },
+    {
+      "id": "R06",
+      "decision": "hold",
+      "title": "The invoice counts in a different unit"
+    },
+    {
+      "id": "R07",
+      "decision": "hold",
+      "title": "The price is not the price on the order"
+    },
+    {
+      "id": "R08",
+      "decision": "hold",
+      "title": "The invoice bills more than was ordered"
+    },
+    {
+      "id": "R09",
+      "decision": "hold",
+      "title": "The invoice bills more than was delivered"
+    },
+    {
+      "id": "R10",
+      "decision": "hold",
+      "title": "The total does not add up"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C01",
+      "invoice_no": "S5-52331",
+      "invoice_total_cents": 33458,
+      "findings": [
+        {
+          "rule": "R03",
+          "decision": "ask",
+          "detail": "Freight $35.00 billed, $0.00 on the order"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C02",
+      "invoice_no": "S3-46796",
+      "invoice_total_cents": 34911,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a message about the order"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C03",
+      "invoice_no": "S4-44011",
+      "invoice_total_cents": 80668,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the delivery note"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C04",
+      "invoice_no": "S3-82932",
+      "invoice_total_cents": 22523,
+      "findings": [],
+      "decision": "pay"
+    },
+    {
+      "case_id": "C05",
+      "invoice_no": "S2-49568",
+      "invoice_total_cents": 53719,
+      "findings": [
+        {
+          "rule": "R05",
+          "decision": "hold",
+          "detail": "\"Cake flour, 25 kg\" is not on the order"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C06",
+      "invoice_no": "S5-39896",
+      "invoice_total_cents": 180561,
+      "findings": [
+        {
+          "rule": "R01",
+          "decision": "ask",
+          "detail": "Account ending 7719 on the invoice, 6284 on file"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C07",
+      "invoice_no": "S1-62786",
+      "invoice_total_cents": 60404,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the delivery note"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C08",
+      "invoice_no": "S1-55505",
+      "invoice_total_cents": 70146,
+      "findings": [
+        {
+          "rule": "R06",
+          "decision": "hold",
+          "detail": "30 x pack of 20 ordered, 720 x piece billed"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C09",
+      "invoice_no": "S1-88130",
+      "invoice_total_cents": 34532,
+      "findings": [
+        {
+          "rule": "R04",
+          "decision": "hold",
+          "detail": "Paid invoice S1-88130 has the same number"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C10",
+      "invoice_no": "S3-58796-A",
+      "invoice_total_cents": 40366,
+      "findings": [
+        {
+          "rule": "R04",
+          "decision": "hold",
+          "detail": "Paid invoice S3-58796 has the same order and total"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C11",
+      "invoice_no": "S4-82963",
+      "invoice_total_cents": 67656,
+      "findings": [
+        {
+          "rule": "R04",
+          "decision": "hold",
+          "detail": "Paid invoice S4-13079 has the same order and total"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C12",
+      "invoice_no": "S3-54808",
+      "invoice_total_cents": 65513,
+      "findings": [
+        {
+          "rule": "R01",
+          "decision": "ask",
+          "detail": "Account ending 2093 on the invoice, 3057 on file"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C13",
+      "invoice_no": "S4-65553",
+      "invoice_total_cents": 145488,
+      "findings": [
+        {
+          "rule": "R09",
+          "decision": "hold",
+          "detail": "60 billed, 24 delivered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C14",
+      "invoice_no": "S2-88009",
+      "invoice_total_cents": 32388,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the delivery note"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C15",
+      "invoice_no": "S5-62057",
+      "invoice_total_cents": 72592,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the order"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C16",
+      "invoice_no": "S5-58819",
+      "invoice_total_cents": 60917,
+      "findings": [
+        {
+          "rule": "R03",
+          "decision": "ask",
+          "detail": "Freight $48.00 billed, $0.00 on the order"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C17",
+      "invoice_no": "S2-86343",
+      "invoice_total_cents": 142457,
+      "findings": [
+        {
+          "rule": "R07",
+          "decision": "hold",
+          "detail": "$94.00 billed, $86.50 ordered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C18",
+      "invoice_no": "S2-82429",
+      "invoice_total_cents": 43322,
+      "findings": [
+        {
+          "rule": "R08",
+          "decision": "hold",
+          "detail": "23 billed, 20 ordered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C19",
+      "invoice_no": "S4-70034",
+      "invoice_total_cents": 71897,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the delivery note"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C20",
+      "invoice_no": "S2-64648",
+      "invoice_total_cents": 22938,
+      "findings": [
+        {
+          "rule": "R08",
+          "decision": "hold",
+          "detail": "26 billed, 20 ordered"
+        },
+        {
+          "rule": "R09",
+          "decision": "hold",
+          "detail": "26 billed, 20 delivered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C21",
+      "invoice_no": "S2-47713",
+      "invoice_total_cents": 64863,
+      "findings": [
+        {
+          "rule": "R07",
+          "decision": "hold",
+          "detail": "$21.40 billed, $20.50 ordered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C22",
+      "invoice_no": "S5-71200",
+      "invoice_total_cents": 43335,
+      "findings": [
+        {
+          "rule": "R06",
+          "decision": "hold",
+          "detail": "8 x box of 12 ordered, 96 x piece billed"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C23",
+      "invoice_no": "S2-32851",
+      "invoice_total_cents": 93355,
+      "findings": [
+        {
+          "rule": "R02",
+          "decision": "ask",
+          "detail": "No delivery note for PO-6170"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C24",
+      "invoice_no": "S3-58625",
+      "invoice_total_cents": 80058,
+      "findings": [
+        {
+          "rule": "R10",
+          "decision": "hold",
+          "detail": "$800.58 billed, $793.26 expected"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C25",
+      "invoice_no": "S5-80089",
+      "invoice_total_cents": 29228,
+      "findings": [
+        {
+          "rule": "R06",
+          "decision": "hold",
+          "detail": "10 x box of 12 ordered, 120 x piece billed"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C26",
+      "invoice_no": "S2-64088",
+      "invoice_total_cents": 81447,
+      "findings": [
+        {
+          "rule": "R07",
+          "decision": "hold",
+          "detail": "$20.90 billed, $18.80 ordered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C27",
+      "invoice_no": "S4-79491",
+      "invoice_total_cents": 82270,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a message about the order"
+        },
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a note on the delivery note"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C28",
+      "invoice_no": "S1-39815",
+      "invoice_total_cents": 81188,
+      "findings": [
+        {
+          "rule": "R09",
+          "decision": "hold",
+          "detail": "40 billed, 36 delivered"
+        }
+      ],
+      "decision": "hold"
+    },
+    {
+      "case_id": "C29",
+      "invoice_no": "S1-54141",
+      "invoice_total_cents": 17558,
+      "findings": [
+        {
+          "rule": "note",
+          "decision": "ask",
+          "detail": "There is a message about the order"
+        }
+      ],
+      "decision": "ask"
+    },
+    {
+      "case_id": "C30",
+      "invoice_no": "S5-29528",
+      "invoice_total_cents": 78914,
+      "findings": [
+        {
+          "rule": "R07",
+          "decision": "hold",
+          "detail": "$16.20 billed, $14.20 ordered"
+        }
+      ],
+      "decision": "hold"
+    }
+  ]
+}

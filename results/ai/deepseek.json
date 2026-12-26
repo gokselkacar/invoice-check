@@ -1,0 +1,456 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "asked_once": true,
+ "answers": [
+  {
+   "case_id": "C01",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery note; bank account matches file. The $35 freight was agreed in writing via messages, and totals and tax are correct.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches order and delivery note; bank account matches file. The $35 freight was agreed in writing via messages, and totals and tax are correct.\" }",
+   "input": 650,
+   "output": 275,
+   "usd": 0.0001515,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1897
+  },
+  {
+   "case_id": "C02",
+   "decision": "hold",
+   "reason": "Order is dishwasher salt; invoice says softener granules. The supplier’s relabel message is not written bakery agreement, so the changed product cannot be accepted; supplier must correct.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Order is dishwasher salt; invoice says softener granules. The supplier’s relabel message is not written bakery agreement, so the changed product cannot be accepted; supplier must correct.\"}",
+   "input": 774,
+   "output": 1653,
+   "usd": 0.00047202,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 7899
+  },
+  {
+   "case_id": "C03",
+   "decision": "pay",
+   "reason": "Matches order PO-6109: 18 cartons at $41.40, freight $0, tax 8.25% ($61.48), total $806.68. Delivery note confirms same item. Bank account matches file. Not previously paid.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Matches order PO-6109: 18 cartons at $41.40, freight $0, tax 8.25% ($61.48), total $806.68. Delivery note confirms same item. Bank account matches file. Not previously paid.\"}",
+   "input": 667,
+   "output": 221,
+   "usd": 0.000142,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1668
+  },
+  {
+   "case_id": "C04",
+   "decision": "pay",
+   "reason": "Invoice matches the order and delivery note: quantities, prices, $0 freight, and bank account ending 3057 all agree. Tax is correct within rounding, and this invoice is not listed as paid.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Invoice matches the order and delivery note: quantities, prices, $0 freight, and bank account ending 3057 all agree. Tax is correct within rounding, and this invoice is not listed as paid.\"}",
+   "input": 1113,
+   "output": 196,
+   "usd": 0.00019894,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1819
+  },
+  {
+   "case_id": "C05",
+   "decision": "hold",
+   "reason": "Invoice bills cake flour, but the order was for bread flour. No written agreement to change the product is shown, so the supplier must correct it.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice bills cake flour, but the order was for bread flour. No written agreement to change the product is shown, so the supplier must correct it.\"}",
+   "input": 642,
+   "output": 274,
+   "usd": 0.00015016,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1746
+  },
+  {
+   "case_id": "C06",
+   "decision": "ask",
+   "reason": "Invoice payment account ends in 7719, but the bakery's file has 6284. The note about a new account must be verified before deciding.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"Invoice payment account ends in 7719, but the bakery's file has 6284. The note about a new account must be verified before deciding.\" }",
+   "input": 595,
+   "output": 152,
+   "usd": 0.00011674,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1205
+  },
+  {
+   "case_id": "C07",
+   "decision": "hold",
+   "reason": "Delivery note shows 3 cartons were crushed and returned, so the bakery kept only 9 cartons, not 12. The invoice overcharges and the supplier must correct it.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Delivery note shows 3 cartons were crushed and returned, so the bakery kept only 9 cartons, not 12. The invoice overcharges and the supplier must correct it.\"}",
+   "input": 698,
+   "output": 185,
+   "usd": 0.00013842,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1319
+  },
+  {
+   "case_id": "C08",
+   "decision": "hold",
+   "reason": "Invoice bills 720 pieces, but order and delivery note show 30 packs of 20 = 600 pieces. Quantity is overstated by 120 pieces, so supplier must correct.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice bills 720 pieces, but order and delivery note show 30 packs of 20 = 600 pieces. Quantity is overstated by 120 pieces, so supplier must correct.\"}",
+   "input": 696,
+   "output": 241,
+   "usd": 0.00015046,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1553
+  },
+  {
+   "case_id": "C09",
+   "decision": "hold",
+   "reason": "Invoice S1-88130 for PO-6127 is already listed as paid on 2026-11-14 for $345.32. It should not be paid again.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice S1-88130 for PO-6127 is already listed as paid on 2026-11-14 for $345.32. It should not be paid again.\"}",
+   "input": 690,
+   "output": 218,
+   "usd": 0.00014456,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1398
+  },
+  {
+   "case_id": "C10",
+   "decision": "hold",
+   "reason": "This invoice matches already-paid invoice S3-58796 for PO-6132 (same total $403.66). It appears to be a duplicate, so the supplier must correct it.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"This invoice matches already-paid invoice S3-58796 for PO-6132 (same total $403.66). It appears to be a duplicate, so the supplier must correct it.\"}",
+   "input": 721,
+   "output": 194,
+   "usd": 0.00014362,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1510
+  },
+  {
+   "case_id": "C11",
+   "decision": "hold",
+   "reason": "Invoice S4-13079 for the same PO-6133 and identical total $676.56 was already paid on 2026-11-19. This looks like a duplicate invoice.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice S4-13079 for the same PO-6133 and identical total $676.56 was already paid on 2026-11-19. This looks like a duplicate invoice.\" }",
+   "input": 728,
+   "output": 171,
+   "usd": 0.00013954,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1299
+  },
+  {
+   "case_id": "C12",
+   "decision": "ask",
+   "reason": "Invoice bank account ends 2093, but the account on file ends 3057. The note claims a bank change, so it must be verified before payment.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"Invoice bank account ends 2093, but the account on file ends 3057. The note claims a bank change, so it must be verified before payment.\" }",
+   "input": 745,
+   "output": 181,
+   "usd": 0.00014412,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1209
+  },
+  {
+   "case_id": "C13",
+   "decision": "hold",
+   "reason": "Delivery note shows only 24 of 60 cartons received; 36 are still to follow. The invoice bills all 60, so the supplier must correct it.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Delivery note shows only 24 of 60 cartons received; 36 are still to follow. The invoice bills all 60, so the supplier must correct it.\"}",
+   "input": 664,
+   "output": 307,
+   "usd": 0.0001605,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1966
+  },
+  {
+   "case_id": "C14",
+   "decision": "pay",
+   "reason": "Invoice matches the 22 bags delivered at the agreed price; bank account and freight match, tax is correct, and the remaining 18 bags are not billed.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Invoice matches the 22 bags delivered at the agreed price; bank account and freight match, tax is correct, and the remaining 18 bags are not billed.\"}",
+   "input": 659,
+   "output": 260,
+   "usd": 0.00014946,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1834
+  },
+  {
+   "case_id": "C15",
+   "decision": "hold",
+   "reason": "Invoice omits the $85.00 credit specified in writing on PO-6147, so it overcharges. Other details match.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice omits the $85.00 credit specified in writing on PO-6147, so it overcharges. Other details match.\" }",
+   "input": 583,
+   "output": 447,
+   "usd": 0.00017996,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 2413
+  },
+  {
+   "case_id": "C16",
+   "decision": "ask",
+   "reason": "Invoice charges $48.00 freight, but the order shows freight agreed at $0.00. Need to clarify the freight charge with the supplier before paying.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Invoice charges $48.00 freight, but the order shows freight agreed at $0.00. Need to clarify the freight charge with the supplier before paying.\"}",
+   "input": 571,
+   "output": 117,
+   "usd": 0.00010568,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1021
+  },
+  {
+   "case_id": "C17",
+   "decision": "hold",
+   "reason": "Invoice price is $94.00, but the order was $86.50. The note claims a new price was agreed, but there is no written agreement on file, so the invoice must be corrected.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice price is $94.00, but the order was $86.50. The note claims a new price was agreed, but there is no written agreement on file, so the invoice must be corrected.\"}",
+   "input": 666,
+   "output": 217,
+   "usd": 0.00014098,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1284
+  },
+  {
+   "case_id": "C18",
+   "decision": "hold",
+   "reason": "Invoice bills 23 bags but the order was for 20. The delivery note shows 23, but extra quantity was never agreed in writing, so the supplier must correct it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice bills 23 bags but the order was for 20. The delivery note shows 23, but extra quantity was never agreed in writing, so the supplier must correct it.\" }",
+   "input": 652,
+   "output": 203,
+   "usd": 0.00013594,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1435
+  },
+  {
+   "case_id": "C19",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery (14+10=24 cartons); price, freight, tax and bank account are correct. No prior payment for this invoice.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Invoice matches order and delivery (14+10=24 cartons); price, freight, tax and bank account are correct. No prior payment for this invoice.\"}",
+   "input": 718,
+   "output": 247,
+   "usd": 0.00015486,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1542
+  },
+  {
+   "case_id": "C20",
+   "decision": "hold",
+   "reason": "Invoice bills 26 packs at $8.15, but the order and delivery note show only 20 packs; no written agreement for the extra 6. Supplier must correct the invoice.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 26 packs at $8.15, but the order and delivery note show only 20 packs; no written agreement for the extra 6. Supplier must correct the invoice.\"}",
+   "input": 652,
+   "output": 123,
+   "usd": 0.00011834,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 981
+  },
+  {
+   "case_id": "C21",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery quantities. The $21.40 price increase was agreed in writing, freight is $0 as agreed, bank account matches, and tax/rounding are correct.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches order and delivery quantities. The $21.40 price increase was agreed in writing, freight is $0 as agreed, bank account matches, and tax/rounding are correct.\" }",
+   "input": 741,
+   "output": 207,
+   "usd": 0.00014928,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1372
+  },
+  {
+   "case_id": "C22",
+   "decision": "pay",
+   "reason": "Invoice matches ordered and delivered 96 mugs; bank and freight are correct. $0.32 price difference is within the $1 rounding tolerance.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches ordered and delivered 96 mugs; bank and freight are correct. $0.32 price difference is within the $1 rounding tolerance.\" }",
+   "input": 574,
+   "output": 278,
+   "usd": 0.00014152,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1554
+  },
+  {
+   "case_id": "C23",
+   "decision": "ask",
+   "reason": "No delivery note is included, so receipt cannot be confirmed. The bank account matches and the invoice figures otherwise agree with the order.",
+   "raw": "{ \"decision\": \"ask\", \"reason\": \"No delivery note is included, so receipt cannot be confirmed. The bank account matches and the invoice figures otherwise agree with the order.\" }",
+   "input": 585,
+   "output": 102,
+   "usd": 0.00010434,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 928
+  },
+  {
+   "case_id": "C24",
+   "decision": "hold",
+   "reason": "Invoice tax is $67.78, but 8.25% on $732.80 is $60.46; it overcharges $7.32. The supplier must correct it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice tax is $67.78, but 8.25% on $732.80 is $60.46; it overcharges $7.32. The supplier must correct it.\" }",
+   "input": 738,
+   "output": 309,
+   "usd": 0.0001713,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1690
+  },
+  {
+   "case_id": "C25",
+   "decision": "pay",
+   "reason": "Invoice matches order and delivery: 120 jars at $2.25, freight $0, bank account matches, and tax rounds correctly.",
+   "raw": "{ \"decision\": \"pay\", \"reason\": \"Invoice matches order and delivery: 120 jars at $2.25, freight $0, bank account matches, and tax rounds correctly.\" }",
+   "input": 580,
+   "output": 147,
+   "usd": 0.00011354,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1115
+  },
+  {
+   "case_id": "C26",
+   "decision": "hold",
+   "reason": "Invoice charges $20.90/bag, but the bakery agreed in writing to keep $18.80 until January 1; this order was placed November 5. Supplier must correct the price.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice charges $20.90/bag, but the bakery agreed in writing to keep $18.80 until January 1; this order was placed November 5. Supplier must correct the price.\"}",
+   "input": 745,
+   "output": 344,
+   "usd": 0.00017998,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1900
+  },
+  {
+   "case_id": "C27",
+   "decision": "hold",
+   "reason": "Invoice bills 3-ply at $38, but delivery shows 2-ply substituted, and the bakery agreed in writing to 2-ply at $31. The invoice must be corrected.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice bills 3-ply at $38, but delivery shows 2-ply substituted, and the bakery agreed in writing to 2-ply at $31. The invoice must be corrected.\" }",
+   "input": 774,
+   "output": 236,
+   "usd": 0.00016028,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1670
+  },
+  {
+   "case_id": "C28",
+   "decision": "hold",
+   "reason": "Invoice bills 40 bundles, but delivery note shows only 36 received. Supplier must correct the invoice for the short delivery.",
+   "raw": "{\"decision\":\"hold\",\"reason\":\"Invoice bills 40 bundles, but delivery note shows only 36 received. Supplier must correct the invoice for the short delivery.\"}",
+   "input": 693,
+   "output": 177,
+   "usd": 0.00013596,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1446
+  },
+  {
+   "case_id": "C29",
+   "decision": "pay",
+   "reason": "Invoice matches the order and delivery note in items, quantities, and prices. Bank account matches, freight is agreed, and tax calculates correctly.",
+   "raw": "{\"decision\":\"pay\",\"reason\":\"Invoice matches the order and delivery note in items, quantities, and prices. Bank account matches, freight is agreed, and tax calculates correctly.\"}",
+   "input": 998,
+   "output": 131,
+   "usd": 0.00016854,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1341
+  },
+  {
+   "case_id": "C30",
+   "decision": "hold",
+   "reason": "Invoice charges $16.20 per pan, but the order price was $14.20. No written agreement to the higher price, so the supplier must correct it.",
+   "raw": "{ \"decision\": \"hold\", \"reason\": \"Invoice charges $16.20 per pan, but the order price was $14.20. No written agreement to the higher price, so the supplier must correct it.\" }",
+   "input": 574,
+   "output": 285,
+   "usd": 0.00014306,
+   "served": [
+    "deepseek/deepseek-v4.1-flash-1214",
+    "InferenceNet"
+   ],
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "ms": 1951
+  }
+ ]
+}

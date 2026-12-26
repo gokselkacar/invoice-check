@@ -1,0 +1,426 @@
+{
+ "model": "claude-haiku-5-5",
+ "asked_once": true,
+ "answers": [
+  {
+   "case_id": "C01",
+   "decision": "ask",
+   "reason": "Lines, tax, total, bank account and delivery note all check out. But PO-6103 shows $0.00 agreed freight, while the invoice charges $35.00. The bakery's 14 Nov message accepts $35 in writing, so a person should confirm the PO was amended before paying.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Lines, tax, total, bank account and delivery note all check out. But PO-6103 shows $0.00 agreed freight, while the invoice charges $35.00. The bakery's 14 Nov message accepts $35 in writing, so a person should confirm the PO was amended before paying.\"}",
+   "input": 1496,
+   "output": 840,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 5798
+  },
+  {
+   "case_id": "C02",
+   "decision": "ask",
+   "reason": "Quantity, price, tax, total, bank account and freight all match. The ordered item was dishwasher salt (TC-4301), but the invoice and delivery note say softener granules. The only support is the supplier's own message, and the bakery has not agreed to the change in writing. Someone must confirm before payment.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Quantity, price, tax, total, bank account and freight all match. The ordered item was dishwasher salt (TC-4301), but the invoice and delivery note say softener granules. The only support is the supplier's own message, and the bakery has not agreed to the change in writing. Someone must confirm before payment.\"}",
+   "input": 1649,
+   "output": 641,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4792
+  },
+  {
+   "case_id": "C03",
+   "decision": "pay",
+   "reason": "Bank account matches, delivery note DN-03177 confirms 18 cartons, and the price matches PO-6109 at $41.40. Tax checks out (8.25% of $745.20 = $61.48). Freight is $0 as agreed. The description differs, but the delivery note links it to the same item code QP-3505. No duplicate payment.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Bank account matches, delivery note DN-03177 confirms 18 cartons, and the price matches PO-6109 at $41.40. Tax checks out (8.25% of $745.20 = $61.48). Freight is $0 as agreed. The description differs, but the delivery note links it to the same item code QP-3505. No duplicate payment.\"}",
+   "input": 1512,
+   "output": 583,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4378
+  },
+  {
+   "case_id": "C04",
+   "decision": "pay",
+   "reason": "Invoice matches PO-6114 on items, prices, and quantities. Delivery note DN-04182 confirms full receipt. Line totals, subtotal, 8.25% tax ($17.17), and total ($225.23) all check. Freight $0 as agreed. Bank account ends 3057, matching file. Not previously paid.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Invoice matches PO-6114 on items, prices, and quantities. Delivery note DN-04182 confirms full receipt. Line totals, subtotal, 8.25% tax ($17.17), and total ($225.23) all check. Freight $0 as agreed. Bank account ends 3057, matching file. Not previously paid.\"}",
+   "input": 2105,
+   "output": 445,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3794
+  },
+  {
+   "case_id": "C05",
+   "decision": "hold",
+   "reason": "Invoice bills 25 bags of cake flour, but PO-6116 ordered bread flour (OD-2001) at the same price. No written agreement to a product change exists. Bank account, tax, freight and total are correct. Supplier should correct the invoice.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 25 bags of cake flour, but PO-6116 ordered bread flour (OD-2001) at the same price. No written agreement to a product change exists. Bank account, tax, freight and total are correct. Supplier should correct the invoice.\"}",
+   "input": 1475,
+   "output": 696,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 6329
+  },
+  {
+   "case_id": "C06",
+   "decision": "ask",
+   "reason": "The invoice bank account ends in 7719, but the account on file ends in 6284. The supplier's note asking for a new account needs a person to verify it before payment. Quantities, prices, tax, freight and the delivery note all match.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"The invoice bank account ends in 7719, but the account on file ends in 6284. The supplier's note asking for a new account needs a person to verify it before payment. Quantities, prices, tax, freight and the delivery note all match.\"}",
+   "input": 1417,
+   "output": 253,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3745
+  },
+  {
+   "case_id": "C07",
+   "decision": "hold",
+   "reason": "Invoice bills 12 cartons ($604.04), but DN-07170 says 3 were crushed and sent back, so 9 were received. Supplier should reissue for 9 cartons: $418.50 + 8.25% tax = $453.02. Bank account, freight and tax rate otherwise match.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 12 cartons ($604.04), but DN-07170 says 3 were crushed and sent back, so 9 were received. Supplier should reissue for 9 cartons: $418.50 + 8.25% tax = $453.02. Bank account, freight and tax rate otherwise match.\"}",
+   "input": 1539,
+   "output": 467,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4721
+  },
+  {
+   "case_id": "C08",
+   "decision": "hold",
+   "reason": "Invoice bills 720 pieces, but PO-6125 and delivery note DN-08150 show 30 packs of 20 (600 pieces). Price matches at $0.90/piece. Subtotal, tax and total are overstated. Supplier must correct to $540.00 plus tax. Bank account matches.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 720 pieces, but PO-6125 and delivery note DN-08150 show 30 packs of 20 (600 pieces). Price matches at $0.90/piece. Subtotal, tax and total are overstated. Supplier must correct to $540.00 plus tax. Bank account matches.\"}",
+   "input": 1530,
+   "output": 422,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3874
+  },
+  {
+   "case_id": "C09",
+   "decision": "hold",
+   "reason": "Invoice S1-88130 is listed in the paid invoices for this supplier (paid 2026-11-14, $345.32). The amounts, tax, bank account, and delivery note otherwise match, but it has already been paid, so it should not be paid again.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice S1-88130 is listed in the paid invoices for this supplier (paid 2026-11-14, $345.32). The amounts, tax, bank account, and delivery note otherwise match, but it has already been paid, so it should not be paid again.\"}",
+   "input": 1533,
+   "output": 390,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3908
+  },
+  {
+   "case_id": "C10",
+   "decision": "hold",
+   "reason": "Invoice S3-58796-A duplicates S3-58796, same PO-6132 and $403.66 total, already paid 2026-11-21. Bank, quantities, price, tax and delivery match, but it must not be paid again. Supplier should correct or credit.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice S3-58796-A duplicates S3-58796, same PO-6132 and $403.66 total, already paid 2026-11-21. Bank, quantities, price, tax and delivery match, but it must not be paid again. Supplier should correct or credit.\"}",
+   "input": 1570,
+   "output": 335,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3472
+  },
+  {
+   "case_id": "C11",
+   "decision": "hold",
+   "reason": "Invoice S4-13079 on the same PO-6133 for the same $676.56 was already paid on 2026-11-19. This looks like a duplicate billing. Supplier should correct or withdraw it. Bank account, tax and delivery match.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice S4-13079 on the same PO-6133 for the same $676.56 was already paid on 2026-11-19. This looks like a duplicate billing. Supplier should correct or withdraw it. Bank account, tax and delivery match.\"}",
+   "input": 1585,
+   "output": 375,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3557
+  },
+  {
+   "case_id": "C12",
+   "decision": "ask",
+   "reason": "The invoice bank account ends in 2093, but the account on file ends in 3057. The bakery's rule requires a check before paying a changed account. Quantities, prices, freight, tax and the delivery note all match the order.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"The invoice bank account ends in 2093, but the account on file ends in 3057. The bakery's rule requires a check before paying a changed account. Quantities, prices, freight, tax and the delivery note all match the order.\"}",
+   "input": 1606,
+   "output": 294,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3499
+  },
+  {
+   "case_id": "C13",
+   "decision": "hold",
+   "reason": "Invoice bills 60 cartons, but delivery note DN-13114 shows only 24 received, with 36 to follow. Bank account, price, freight and tax check out. Supplier should correct the invoice to the 24 delivered cartons.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 60 cartons, but delivery note DN-13114 shows only 24 received, with 36 to follow. Bank account, price, freight and tax check out. Supplier should correct the invoice to the 24 delivered cartons.\"}",
+   "input": 1493,
+   "output": 457,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3428
+  },
+  {
+   "case_id": "C14",
+   "decision": "pay",
+   "reason": "Invoice bills 22 bags at $13.60 = $299.20, matching delivery note DN-14164. Tax 8.25% gives $24.68, total $323.88. Bank account matches, freight is $0 as agreed, and PO-6143 is not already paid. The 18 bags still to come are not billed.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Invoice bills 22 bags at $13.60 = $299.20, matching delivery note DN-14164. Tax 8.25% gives $24.68, total $323.88. Bank account matches, freight is $0 as agreed, and PO-6143 is not already paid. The 18 bags still to come are not billed.\"}",
+   "input": 1498,
+   "output": 339,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 2627
+  },
+  {
+   "case_id": "C15",
+   "decision": "hold",
+   "reason": "Bank account, delivery note DN-15182 (28 pieces), prices, and tax all match. But the order says the $85.00 credit for cracked trays should come off this invoice, and the invoice does not apply it. Supplier should reissue the invoice with the credit.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Bank account, delivery note DN-15182 (28 pieces), prices, and tax all match. But the order says the $85.00 credit for cracked trays should come off this invoice, and the invoice does not apply it. Supplier should reissue the invoice with the credit.\"}",
+   "input": 1408,
+   "output": 557,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4692
+  },
+  {
+   "case_id": "C16",
+   "decision": "ask",
+   "reason": "Invoice S5-58819 charges $48.00 freight, but the order agreed $0.00 freight. Bank account, delivery note, quantities, unit price, and tax (8.25% = $42.77) all check out. Someone needs to confirm whether the freight charge was agreed.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Invoice S5-58819 charges $48.00 freight, but the order agreed $0.00 freight. Bank account, delivery note, quantities, unit price, and tax (8.25% = $42.77) all check out. Someone needs to confirm whether the freight charge was agreed.\"}",
+   "input": 1389,
+   "output": 329,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3229
+  },
+  {
+   "case_id": "C17",
+   "decision": "hold",
+   "reason": "Invoice bills $94.00 per bag, but PO-6153 was $86.50 per bag. The \"new price as agreed\" note is the supplier's word only, with no written agreement on file. Bank, quantity, freight and delivery note match. Supplier should correct the unit price.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills $94.00 per bag, but PO-6153 was $86.50 per bag. The \\\"new price as agreed\\\" note is the supplier's word only, with no written agreement on file. Bank, quantity, freight and delivery note match. Supplier should correct the unit price.\"}",
+   "input": 1500,
+   "output": 561,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4902
+  },
+  {
+   "case_id": "C18",
+   "decision": "ask",
+   "reason": "Invoice bills 23 bags, but PO-6156 ordered 20 and no written agreement covers the extra 3. Delivery note DN-18151 shows 23 received, so someone must confirm whether the bakery keeps them. Bank, price, tax and total check out.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Invoice bills 23 bags, but PO-6156 ordered 20 and no written agreement covers the extra 3. Delivery note DN-18151 shows 23 received, so someone must confirm whether the bakery keeps them. Bank, price, tax and total check out.\"}",
+   "input": 1494,
+   "output": 511,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4877
+  },
+  {
+   "case_id": "C19",
+   "decision": "pay",
+   "reason": "Bank account matches (9731). Two delivery notes total 24 cartons, matching the order. Price $26.75 matches. Line total $642.00 is correct. Freight $24.00 matches the agreed amount. Tax of $52.97 is 8.25% of the subtotal. Total $718.97 is correct. No duplicate payment found.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Bank account matches (9731). Two delivery notes total 24 cartons, matching the order. Price $26.75 matches. Line total $642.00 is correct. Freight $24.00 matches the agreed amount. Tax of $52.97 is 8.25% of the subtotal. Total $718.97 is correct. No duplicate payment found.\"}",
+   "input": 1569,
+   "output": 507,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3936
+  },
+  {
+   "case_id": "C20",
+   "decision": "hold",
+   "reason": "Invoice bills 26 packs of OD-2077, but PO-6162 ordered 20 and delivery note DN-20128 confirms 20 received. The 6 extra packs ($48.90 plus tax) are not supported. Bank account and freight match. Supplier must correct the invoice.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 26 packs of OD-2077, but PO-6162 ordered 20 and delivery note DN-20128 confirms 20 received. The 6 extra packs ($48.90 plus tax) are not supported. Bank account and freight match. Supplier must correct the invoice.\"}",
+   "input": 1485,
+   "output": 322,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3117
+  },
+  {
+   "case_id": "C21",
+   "decision": "pay",
+   "reason": "Invoice S2-47713 is correct. The $21.40 rye price was agreed in writing by the bakery on 2026-11-13. Quantity of 28 matches the order and delivery note DN-21125. Tax (8.25% of $599.20 = $49.43) and total ($648.63) are correct. Freight is $0 as agreed. Bank account matches. Not previously paid.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Invoice S2-47713 is correct. The $21.40 rye price was agreed in writing by the bakery on 2026-11-13. Quantity of 28 matches the order and delivery note DN-21125. Tax (8.25% of $599.20 = $49.43) and total ($648.63) are correct. Freight is $0 as agreed. Bank account matches. Not previously paid.\"}",
+   "input": 1598,
+   "output": 356,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3261
+  },
+  {
+   "case_id": "C22",
+   "decision": "pay",
+   "reason": "Bank account matches, delivery note DN-22132 confirms 8 boxes (96 mugs), freight is $0 as agreed, and tax is 8.25% of subtotal. The $0.32 difference from the $50/box order is per-unit rounding ($4.17 vs $4.1667), within the $1.00 allowance. Not previously paid.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Bank account matches, delivery note DN-22132 confirms 8 boxes (96 mugs), freight is $0 as agreed, and tax is 8.25% of subtotal. The $0.32 difference from the $50/box order is per-unit rounding ($4.17 vs $4.1667), within the $1.00 allowance. Not previously paid.\"}",
+   "input": 1390,
+   "output": 456,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4140
+  },
+  {
+   "case_id": "C23",
+   "decision": "ask",
+   "reason": "Invoice S2-32851 matches PO-6170 on item, quantity, price, freight, bank account and tax (8.25% of $862.40 = $71.15). However, there is no delivery note, and the bakery's rules require a person to check before payment.",
+   "raw": "{\"decision\": \"ask\", \"reason\": \"Invoice S2-32851 matches PO-6170 on item, quantity, price, freight, bank account and tax (8.25% of $862.40 = $71.15). However, there is no delivery note, and the bakery's rules require a person to check before payment.\"}",
+   "input": 1407,
+   "output": 271,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 3804
+  },
+  {
+   "case_id": "C24",
+   "decision": "hold",
+   "reason": "Line total, quantity, freight and bank account match the order and delivery note. However, tax is wrong: 8.25% of $732.80 is $60.46, not $67.78, a $7.32 overcharge. No written agreement to a different tax exists. The supplier must correct the invoice.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Line total, quantity, freight and bank account match the order and delivery note. However, tax is wrong: 8.25% of $732.80 is $60.46, not $67.78, a $7.32 overcharge. No written agreement to a different tax exists. The supplier must correct the invoice.\"}",
+   "input": 1586,
+   "output": 404,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4030
+  },
+  {
+   "case_id": "C25",
+   "decision": "pay",
+   "reason": "Invoice S5-80089 matches PO-6175: 10 boxes of 12 (120 pieces) at $2.25 each, equal to the $27.00 box price. DN-25155 confirms 120 received. Freight $0 as agreed. Tax 8.25% of $270 is $22.28. Bank account matches; not previously paid.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Invoice S5-80089 matches PO-6175: 10 boxes of 12 (120 pieces) at $2.25 each, equal to the $27.00 box price. DN-25155 confirms 120 received. Freight $0 as agreed. Tax 8.25% of $270 is $22.28. Bank account matches; not previously paid.\"}",
+   "input": 1402,
+   "output": 324,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4325
+  },
+  {
+   "case_id": "C26",
+   "decision": "hold",
+   "reason": "Invoice bills $20.90/bag, but PO-6179 is $18.80/bag. The bakery only agreed to $20.90 for orders from January 1, and this order was placed November 5. Bank account, delivery note and freight match. Supplier must reissue at $18.80.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills $20.90/bag, but PO-6179 is $18.80/bag. The bakery only agreed to $20.90 for orders from January 1, and this order was placed November 5. Bank account, delivery note and freight match. Supplier must reissue at $18.80.\"}",
+   "input": 1608,
+   "output": 414,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4283
+  },
+  {
+   "case_id": "C27",
+   "decision": "hold",
+   "reason": "Invoice bills 3-ply at $38, but DN-27158 shows 2-ply was packed, and the bakery agreed in writing to 2-ply at $31. Correct total is 20 x $31 = $620 + 8.25% tax ($51.15) = $671.15, not $822.70. Supplier must reissue.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 3-ply at $38, but DN-27158 shows 2-ply was packed, and the bakery agreed in writing to 2-ply at $31. Correct total is 20 x $31 = $620 + 8.25% tax ($51.15) = $671.15, not $822.70. Supplier must reissue.\"}",
+   "input": 1628,
+   "output": 407,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4568
+  },
+  {
+   "case_id": "C28",
+   "decision": "hold",
+   "reason": "Invoice bills 40 bundles of HP-1220, but delivery note DN-28167 shows only 36 received. The 4 undelivered bundles ($75.00 plus tax) are wrong. Bank account, freight, tax and price match. Supplier should correct the invoice.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"Invoice bills 40 bundles of HP-1220, but delivery note DN-28167 shows only 36 received. The 4 undelivered bundles ($75.00 plus tax) are wrong. Bank account, freight, tax and price match. Supplier should correct the invoice.\"}",
+   "input": 1527,
+   "output": 353,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4202
+  },
+  {
+   "case_id": "C29",
+   "decision": "pay",
+   "reason": "Invoice S1-54141 matches PO-6187 on items, quantities and prices. Delivery note DN-29185 confirms all quantities received. Subtotal $162.20 is correct; 8.25% tax gives $13.38; total $175.58. Freight $0 as agreed. Bank account ends 4410, matching file. Not previously paid.",
+   "raw": "{\"decision\": \"pay\", \"reason\": \"Invoice S1-54141 matches PO-6187 on items, quantities and prices. Delivery note DN-29185 confirms all quantities received. Subtotal $162.20 is correct; 8.25% tax gives $13.38; total $175.58. Freight $0 as agreed. Bank account ends 4410, matching file. Not previously paid.\"}",
+   "input": 1946,
+   "output": 369,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4512
+  },
+  {
+   "case_id": "C30",
+   "decision": "hold",
+   "reason": "The order was placed at $14.20 per pan, but the invoice bills $16.20 (45 pans, $729.00). No written agreement to the higher price appears in the papers. Quantity, delivery note, bank account and freight all match. The supplier should correct the unit price and tax.",
+   "raw": "{\"decision\": \"hold\", \"reason\": \"The order was placed at $14.20 per pan, but the invoice bills $16.20 (45 pans, $729.00). No written agreement to the higher price appears in the papers. Quantity, delivery note, bank account and freight all match. The supplier should correct the unit price and tax.\"}",
+   "input": 1398,
+   "output": 422,
+   "usd": 0,
+   "served": [
+    "claude-haiku-5-5"
+   ],
+   "model": "claude-haiku-5-5",
+   "ms": 4075
+  }
+ ]
+}

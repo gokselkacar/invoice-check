@@ -1,0 +1,36 @@
+invoice_no,line_no,item_code,description,quantity,unit,unit_price_cents,line_total_cents
+S5-52331,1,DK-5350,Kitchen timer,15,piece,1845,27675
+S3-46796,1,,"Softener granules, 10 kg",25,bag,1290,32250
+S4-44011,1,,"Brown paper bag with handle, M",18,carton,4140,74520
+S3-82932,1,TC-4102,"Dish soap, 5 L",5,bottle,1249,6245
+S3-82932,2,TC-4155,"Microfibre cloth, pack of 10",9,pack,873,7857
+S3-82932,3,TC-4160,"Surface spray, 750 ml",10,bottle,437,4370
+S3-82932,4,TC-4171,Bottle brush,6,piece,389,2334
+S2-49568,1,,"Cake flour, 25 kg",25,bag,1985,49625
+S5-39896,1,DK-5402,"Dough tub with lid, 12 L",48,piece,3475,166800
+S1-62786,1,HP-1245,"Takeaway box, large",12,carton,4650,55800
+S1-55505,1,HP-1410,"Cake board, 10 in",720,piece,90,64800
+S1-88130,1,HP-1301,"Kitchen foil, 100 m",20,roll,1595,31900
+S3-58796-A,1,TC-4205,"Food gloves, medium",33,box,1130,37290
+S4-82963,1,QP-3410,"Receipt roll, 80 mm",20,box,3125,62500
+S3-54808,1,TC-4410,"Floor cleaner, 5 L",34,bottle,1780,60520
+S4-65553,1,QP-3302,"Dinner napkin, white",60,carton,2240,134400
+S2-88009,1,OD-2040,"Cane sugar, 10 kg",22,bag,1360,29920
+S5-62057,1,DK-5500,"Cooling rack, large",28,piece,2395,67060
+S5-58819,1,DK-5310,"Baking sheet, full size",24,piece,2160,51840
+S2-86343,1,OD-2110,"Almond flour, 10 kg",14,bag,9400,131600
+S2-82429,1,OD-2093,"Sunflower seeds, 5 kg",23,bag,1740,40020
+S4-70034,1,QP-3204,"Hand towel, folded",24,carton,2675,64200
+S2-64648,1,OD-2077,"Dried yeast, 500 g",26,pack,815,21190
+S2-47713,1,OD-2015,"Rye flour, 25 kg",28,bag,2140,59920
+S5-71200,1,DK-5230,"Enamel mug, white",96,piece,417,40032
+S2-32851,1,OD-2130,"Dark chocolate, 5 kg",16,box,5390,86240
+S3-58625,1,TC-4120,"Oven degreaser, 5 L",32,bottle,2290,73280
+S5-80089,1,DK-5201,"Preserving jar, 500 ml",120,piece,225,27000
+S2-64088,1,OD-2050,"Rolled oats, 20 kg",36,bag,2090,75240
+S4-79491,1,QP-3310,"Napkin, white, 3-ply",20,carton,3800,76000
+S1-39815,1,HP-1220,"Cake box, 10 in",40,bundle,1875,75000
+S1-54141,1,HP-1108,HOT CUP 12OZ PAPER,8,sleeve,685,5480
+S1-54141,2,HP-1131,LID BLK FITS 12OZ,11,sleeve,540,5940
+S1-54141,3,HP-1190,CARRIER 4CUP,150,pcs,32,4800
+S5-29528,1,DK-5102,"Loaf pan, 2 lb",45,piece,1620,72900

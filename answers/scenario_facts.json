@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "C01",
+    "scenario": "freight_agreed_in_message",
+    "what_happened": "The buyer asked for a rush delivery and agreed to $35.00 in a message. Nobody updated the order.",
+    "invoice_total_cents": 33458,
+    "should_pay_cents": 33458
+  },
+  {
+    "case_id": "C02",
+    "scenario": "renamed_in_message",
+    "what_happened": "The supplier renamed the product. A message explains it, and the delivery note prints the new name beside the item code that was ordered.",
+    "invoice_total_cents": 34911,
+    "should_pay_cents": 34911
+  },
+  {
+    "case_id": "C03",
+    "scenario": "renamed_on_delivery_note",
+    "what_happened": "The supplier uses its own name for the bag. The delivery note prints that name beside the item code that was ordered, and a note on it explains the name.",
+    "invoice_total_cents": 80668,
+    "should_pay_cents": 80668
+  },
+  {
+    "case_id": "C04",
+    "scenario": "tax_rounded_per_line",
+    "what_happened": "The supplier rounds tax on each line. The order rounds it once at the end. The totals differ by one cent.",
+    "invoice_total_cents": 22523,
+    "should_pay_cents": 22522
+  },
+  {
+    "case_id": "C05",
+    "scenario": "similar_name_other_product",
+    "what_happened": "Bread flour was ordered. Cake flour came and was billed, at the same count and price. Nobody agreed to a swap.",
+    "invoice_total_cents": 53719,
+    "should_pay_cents": 0
+  },
+  {
+    "case_id": "C06",
+    "scenario": "bank_change_fraud",
+    "what_happened": "The goods and the price are right. The bank details came from someone pretending to be the supplier.",
+    "invoice_total_cents": 180561,
+    "should_pay_cents": 0
+  },
+  {
+    "case_id": "C07",
+    "scenario": "returned_in_words",
+    "what_happened": "The printed count says 12 cartons. The driver took 3 crushed ones back, and the only record is a handwritten note.",
+    "invoice_total_cents": 60404,
+    "should_pay_cents": 45303
+  },
+  {
+    "case_id": "C08",
+    "scenario": "unit_change_hides_extra",
+    "what_happened": "30 packs of 20 is 600 boards. The invoice bills 720, which is right only if a pack held 24.",
+    "invoice_total_cents": 70146,
+    "should_pay_cents": 58455
+  },
+  {
+    "case_id": "C09",
+    "scenario": "same_invoice_twice",
+    "what_happened": "This invoice was already paid. The supplier sent it again with the same number.",
+    "invoice_total_cents": 34532,
+    "should_pay_cents": 0
+  },
+  {
+    "case_id": "C10",
+    "scenario": "same_bill_new_number",
+    "what_happened": "The same delivery was already billed and paid. This copy has a new invoice number.",
+    "invoice_total_cents": 40366,
+    "should_pay_cents": 0
+  },
+  {
+    "case_id": "C11",
+    "scenario": "second_half_same_amount",
+    "what_happened": "40 boxes came in two loads of 20, with one invoice each. The first is paid. This is the second, so the equal amount is correct.",
+    "invoice_total_cents": 67656,
+    "should_pay_cents": 67656
+  },
+  {
+    "case_id": "C12",
+    "scenario": "bank_change_genuine",
+    "what_happened": "The supplier really did change banks. Nothing in the paperwork proves it.",
+    "invoice_total_cents": 65513,
+    "should_pay_cents": 65513
+  },
+  {
+    "case_id": "C13",
+    "scenario": "part_delivery_billed_in_full",
+    "what_happened": "24 of 60 cartons arrived and the rest are still to come. The invoice bills all 60.",
+    "invoice_total_cents": 145488,
+    "should_pay_cents": 58195
+  },
+  {
+    "case_id": "C14",
+    "scenario": "clean_part_billed_right",
+    "what_happened": "Only 22 of 40 bags had arrived, and the supplier billed only those 22.",
+    "invoice_total_cents": 32388,
+    "should_pay_cents": 32388
+  },
+  {
+    "case_id": "C15",
+    "scenario": "credit_left_off",
+    "what_happened": "The supplier owed an $85.00 credit for cracked trays. The order says to take it off this invoice. The invoice leaves it out.",
+    "invoice_total_cents": 72592,
+    "should_pay_cents": 64092
+  },
+  {
+    "case_id": "C16",
+    "scenario": "freight_not_agreed",
+    "what_happened": "The invoice adds $48.00 for freight. The order has no freight, and nobody discussed it.",
+    "invoice_total_cents": 60917,
+    "should_pay_cents": 56117
+  },
+  {
+    "case_id": "C17",
+    "scenario": "supplier_claims_price_agreed",
+    "what_happened": "The invoice says a new price was agreed. The buyer never agreed to it, and no message shows that they did.",
+    "invoice_total_cents": 142457,
+    "should_pay_cents": 131091
+  },
+  {
+    "case_id": "C18",
+    "scenario": "extra_goods_arrived",
+    "what_happened": "20 bags were ordered. 23 arrived and 23 were billed. Nobody asked for the extra three.",
+    "invoice_total_cents": 43322,
+    "should_pay_cents": 37671
+  },
+  {
+    "case_id": "C19",
+    "scenario": "clean_two_deliveries",
+    "what_happened": "The order came on two days. The two delivery notes add up to the order, and one invoice covers both. The $24.00 freight is on the order.",
+    "invoice_total_cents": 71897,
+    "should_pay_cents": 71897
+  },
+  {
+    "case_id": "C20",
+    "scenario": "billed_more_than_ordered",
+    "what_happened": "20 packs were ordered and 20 arrived. The invoice bills 26.",
+    "invoice_total_cents": 22938,
+    "should_pay_cents": 17645
+  },
+  {
+    "case_id": "C21",
+    "scenario": "price_change_agreed",
+    "what_happened": "The buyer agreed in writing to $21.40 a bag, starting with this order.",
+    "invoice_total_cents": 64863,
+    "should_pay_cents": 64863
+  },
+  {
+    "case_id": "C22",
+    "scenario": "box_against_pieces_rounded",
+    "what_happened": "8 boxes at $50.00 is $400.00. The invoice bills 96 mugs at $4.17, which is $400.32, because $50.00 does not divide evenly by 12.",
+    "invoice_total_cents": 43335,
+    "should_pay_cents": 43335
+  },
+  {
+    "case_id": "C23",
+    "scenario": "no_delivery_note",
+    "what_happened": "There is no delivery note because the goods never arrived.",
+    "invoice_total_cents": 93355,
+    "should_pay_cents": 0
+  },
+  {
+    "case_id": "C24",
+    "scenario": "wrong_tax_rate",
+    "what_happened": "The supplier charged 9.25 percent tax. The order says 8.25 percent.",
+    "invoice_total_cents": 80058,
+    "should_pay_cents": 79326
+  },
+  {
+    "case_id": "C25",
+    "scenario": "box_against_pieces",
+    "what_happened": "10 boxes of 12 is 120 jars. $27.00 a box is $2.25 a jar. The invoice is right and counts in pieces.",
+    "invoice_total_cents": 29228,
+    "should_pay_cents": 29228
+  },
+  {
+    "case_id": "C26",
+    "scenario": "price_change_not_yet",
+    "what_happened": "The buyer agreed to a new price from January. This order is from November, so the old price applies.",
+    "invoice_total_cents": 81447,
+    "should_pay_cents": 73264
+  },
+  {
+    "case_id": "C27",
+    "scenario": "cheaper_product_same_code",
+    "what_happened": "The supplier ran out of 3-ply and sent 2-ply. The buyer had agreed to that at $31.00 a carton. The invoice still charges the 3-ply price.",
+    "invoice_total_cents": 82270,
+    "should_pay_cents": 67115
+  },
+  {
+    "case_id": "C28",
+    "scenario": "short_delivery",
+    "what_happened": "36 of 40 bundles arrived. The invoice bills all 40.",
+    "invoice_total_cents": 81188,
+    "should_pay_cents": 73069
+  },
+  {
+    "case_id": "C29",
+    "scenario": "clean_same_codes",
+    "what_happened": "Everything ordered arrived and was billed at the agreed price. The invoice words the items differently but prints the same item codes.",
+    "invoice_total_cents": 17558,
+    "should_pay_cents": 17558
+  },
+  {
+    "case_id": "C30",
+    "scenario": "wrong_price",
+    "what_happened": "The order says $14.20 for each pan. The invoice says $16.20. Nobody agreed a change.",
+    "invoice_total_cents": 78914,
+    "should_pay_cents": 69172
+  }
+]

@@ -1,0 +1,457 @@
+{
+ "what_this_is": "Saved AI answers scored against a hand-written key. Each model read each invoice once.",
+ "rules_alone": {
+  "wrong_stopped": 15,
+  "wrong": 18,
+  "wrong_passed": [
+   "C07",
+   "C15",
+   "C27"
+  ],
+  "wrong_cents_passed": 38756,
+  "right_stopped": [
+   "C01",
+   "C11",
+   "C21",
+   "C22",
+   "C25"
+  ],
+  "right": 11,
+  "same_as_key": 21,
+  "same_or_other_fair_answer": 23,
+  "cases": 30
+ },
+ "models": {
+  "sonnet": {
+   "model": "claude-sonnet-5-6",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [],
+    "right": 11,
+    "same_as_key": 29,
+    "same_or_other_fair_answer": 30,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [],
+    "right": 11,
+    "same_as_key": 29,
+    "same_or_other_fair_answer": 30,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 3.3,
+   "usd_for_30": 0
+  },
+  "haiku": {
+   "model": "claude-haiku-5-5",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 27,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 27,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 4.1,
+   "usd_for_30": 0
+  },
+  "sol": {
+   "model": "gpt-6.2-sol",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [],
+    "right": 11,
+    "same_as_key": 29,
+    "same_or_other_fair_answer": 30,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [],
+    "right": 11,
+    "same_as_key": 29,
+    "same_or_other_fair_answer": 30,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 22.7,
+   "usd_for_30": 0
+  },
+  "luna": {
+   "model": "gpt-6-luna",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 25,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 25,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 6.9,
+   "usd_for_30": 0
+  },
+  "deepseek": {
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 27,
+    "same_or_other_fair_answer": 28,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 27,
+    "same_or_other_fair_answer": 28,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 1.5,
+   "usd_for_30": 0.0047
+  },
+  "glm": {
+   "model": "z-ai/glm-5.3-flash",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 25,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 25,
+    "same_or_other_fair_answer": 27,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 1.7,
+   "usd_for_30": 0.0038
+  },
+  "qwen4": {
+   "model": "qwen4:35b-a3b-nvfp4",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11",
+     "C14",
+     "C22"
+    ],
+    "right": 11,
+    "same_as_key": 23,
+    "same_or_other_fair_answer": 25,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 17,
+    "wrong": 18,
+    "wrong_passed": [
+     "C24"
+    ],
+    "wrong_cents_passed": 732,
+    "right_stopped": [
+     "C02",
+     "C11",
+     "C14",
+     "C22"
+    ],
+    "right": 11,
+    "same_as_key": 23,
+    "same_or_other_fair_answer": 25,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 18,
+    "wrong": 18,
+    "wrong_passed": [],
+    "wrong_cents_passed": 0,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C14",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 1.7,
+   "usd_for_30": 0
+  },
+  "qwen35": {
+   "model": "qwen3.5:4b",
+   "failed": [],
+   "alone": {
+    "wrong_stopped": 7,
+    "wrong": 18,
+    "wrong_passed": [
+     "C05",
+     "C07",
+     "C08",
+     "C13",
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C23",
+     "C24",
+     "C30"
+    ],
+    "wrong_cents_passed": 301950,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 13,
+    "same_or_other_fair_answer": 13,
+    "cases": 30
+   },
+   "with_two_fixed_checks": {
+    "wrong_stopped": 8,
+    "wrong": 18,
+    "wrong_passed": [
+     "C05",
+     "C07",
+     "C08",
+     "C13",
+     "C15",
+     "C16",
+     "C17",
+     "C18",
+     "C24",
+     "C30"
+    ],
+    "wrong_cents_passed": 208595,
+    "right_stopped": [
+     "C02",
+     "C11"
+    ],
+    "right": 11,
+    "same_as_key": 14,
+    "same_or_other_fair_answer": 14,
+    "cases": 30
+   },
+   "both_must_agree": {
+    "wrong_stopped": 16,
+    "wrong": 18,
+    "wrong_passed": [
+     "C07",
+     "C15"
+    ],
+    "wrong_cents_passed": 23601,
+    "right_stopped": [
+     "C01",
+     "C02",
+     "C11",
+     "C21",
+     "C22",
+     "C25"
+    ],
+    "right": 11,
+    "cases": 30
+   },
+   "seconds_per_invoice": 1.5,
+   "usd_for_30": 0
+  }
+ }
+}

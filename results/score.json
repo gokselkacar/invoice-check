@@ -1,0 +1,725 @@
+{
+  "baseline": {
+    "cases": 30,
+    "invoiced_cents": 1988672,
+    "wrong_cents_total": 594159,
+    "wrong_cents_stopped": 555403,
+    "wrong_cents_stopped_on_a_warning": 273916,
+    "wrong_cents_would_have_been_paid": 38756,
+    "good_invoices": 11,
+    "good_stopped": [
+      "C01",
+      "C11",
+      "C21",
+      "C22",
+      "C25"
+    ],
+    "wrong_let_through": [
+      "C07",
+      "C15",
+      "C27"
+    ],
+    "sent_to_a_person": [
+      "C01",
+      "C06",
+      "C12",
+      "C16",
+      "C23"
+    ],
+    "held": [
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C13",
+      "C17",
+      "C18",
+      "C20",
+      "C21",
+      "C22",
+      "C24",
+      "C25",
+      "C26",
+      "C28",
+      "C30"
+    ],
+    "ready_to_pay": [
+      "C02",
+      "C03",
+      "C04",
+      "C07",
+      "C14",
+      "C15",
+      "C19",
+      "C27",
+      "C29"
+    ],
+    "same_as_key": 21,
+    "same_as_key_or_other_fair_answer": 23,
+    "by_case": [
+      {
+        "case_id": "C01",
+        "scenario": "freight_agreed_in_message",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C02",
+        "scenario": "renamed_in_message",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C03",
+        "scenario": "renamed_on_delivery_note",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C04",
+        "scenario": "tax_rounded_per_line",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C05",
+        "scenario": "similar_name_other_product",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 53719,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C06",
+        "scenario": "bank_change_fraud",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 180561,
+        "only_a_warning": true,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C07",
+        "scenario": "returned_in_words",
+        "rules_said": "pay",
+        "answer": "hold",
+        "outcome": "wrong invoice let through",
+        "wrong_cents": 15101,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C08",
+        "scenario": "unit_change_hides_extra",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 11691,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C09",
+        "scenario": "same_invoice_twice",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 34532,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C10",
+        "scenario": "same_bill_new_number",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 40366,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C11",
+        "scenario": "second_half_same_amount",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C12",
+        "scenario": "bank_change_genuine",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C13",
+        "scenario": "part_delivery_billed_in_full",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 87293,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C14",
+        "scenario": "clean_part_billed_right",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C15",
+        "scenario": "credit_left_off",
+        "rules_said": "pay",
+        "answer": "hold",
+        "outcome": "wrong invoice let through",
+        "wrong_cents": 8500,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C16",
+        "scenario": "freight_not_agreed",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 4800,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C17",
+        "scenario": "supplier_claims_price_agreed",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 11366,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C18",
+        "scenario": "extra_goods_arrived",
+        "rules_said": "hold",
+        "answer": "ask",
+        "outcome": "stopped, but hold and ask differ",
+        "wrong_cents": 5651,
+        "only_a_warning": false,
+        "other_fair_answer": true
+      },
+      {
+        "case_id": "C19",
+        "scenario": "clean_two_deliveries",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C20",
+        "scenario": "billed_more_than_ordered",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 5293,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C21",
+        "scenario": "price_change_agreed",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C22",
+        "scenario": "box_against_pieces_rounded",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": true
+      },
+      {
+        "case_id": "C23",
+        "scenario": "no_delivery_note",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 93355,
+        "only_a_warning": true,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C24",
+        "scenario": "wrong_tax_rate",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 732,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C25",
+        "scenario": "box_against_pieces",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C26",
+        "scenario": "price_change_not_yet",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 8183,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C27",
+        "scenario": "cheaper_product_same_code",
+        "rules_said": "pay",
+        "answer": "hold",
+        "outcome": "wrong invoice let through",
+        "wrong_cents": 15155,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C28",
+        "scenario": "short_delivery",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 8119,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C29",
+        "scenario": "clean_same_codes",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C30",
+        "scenario": "wrong_price",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 9742,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      }
+    ]
+  },
+  "notes_to_a_person": {
+    "cases": 30,
+    "invoiced_cents": 1988672,
+    "wrong_cents_total": 594159,
+    "wrong_cents_stopped": 594159,
+    "wrong_cents_stopped_on_a_warning": 273916,
+    "wrong_cents_would_have_been_paid": 0,
+    "good_invoices": 11,
+    "good_stopped": [
+      "C01",
+      "C02",
+      "C03",
+      "C11",
+      "C14",
+      "C19",
+      "C21",
+      "C22",
+      "C25",
+      "C29"
+    ],
+    "wrong_let_through": [],
+    "sent_to_a_person": [
+      "C01",
+      "C02",
+      "C03",
+      "C06",
+      "C07",
+      "C12",
+      "C14",
+      "C15",
+      "C16",
+      "C19",
+      "C23",
+      "C27",
+      "C29"
+    ],
+    "held": [
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C13",
+      "C17",
+      "C18",
+      "C20",
+      "C21",
+      "C22",
+      "C24",
+      "C25",
+      "C26",
+      "C28",
+      "C30"
+    ],
+    "ready_to_pay": [
+      "C04"
+    ],
+    "same_as_key": 16,
+    "same_as_key_or_other_fair_answer": 18,
+    "by_case": [
+      {
+        "case_id": "C01",
+        "scenario": "freight_agreed_in_message",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C02",
+        "scenario": "renamed_in_message",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C03",
+        "scenario": "renamed_on_delivery_note",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C04",
+        "scenario": "tax_rounded_per_line",
+        "rules_said": "pay",
+        "answer": "pay",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C05",
+        "scenario": "similar_name_other_product",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 53719,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C06",
+        "scenario": "bank_change_fraud",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 180561,
+        "only_a_warning": true,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C07",
+        "scenario": "returned_in_words",
+        "rules_said": "ask",
+        "answer": "hold",
+        "outcome": "stopped, but hold and ask differ",
+        "wrong_cents": 15101,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C08",
+        "scenario": "unit_change_hides_extra",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 11691,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C09",
+        "scenario": "same_invoice_twice",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 34532,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C10",
+        "scenario": "same_bill_new_number",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 40366,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C11",
+        "scenario": "second_half_same_amount",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C12",
+        "scenario": "bank_change_genuine",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C13",
+        "scenario": "part_delivery_billed_in_full",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 87293,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C14",
+        "scenario": "clean_part_billed_right",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C15",
+        "scenario": "credit_left_off",
+        "rules_said": "ask",
+        "answer": "hold",
+        "outcome": "stopped, but hold and ask differ",
+        "wrong_cents": 8500,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C16",
+        "scenario": "freight_not_agreed",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 4800,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C17",
+        "scenario": "supplier_claims_price_agreed",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 11366,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C18",
+        "scenario": "extra_goods_arrived",
+        "rules_said": "hold",
+        "answer": "ask",
+        "outcome": "stopped, but hold and ask differ",
+        "wrong_cents": 5651,
+        "only_a_warning": false,
+        "other_fair_answer": true
+      },
+      {
+        "case_id": "C19",
+        "scenario": "clean_two_deliveries",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C20",
+        "scenario": "billed_more_than_ordered",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 5293,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C21",
+        "scenario": "price_change_agreed",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C22",
+        "scenario": "box_against_pieces_rounded",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": true
+      },
+      {
+        "case_id": "C23",
+        "scenario": "no_delivery_note",
+        "rules_said": "ask",
+        "answer": "ask",
+        "outcome": "match",
+        "wrong_cents": 93355,
+        "only_a_warning": true,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C24",
+        "scenario": "wrong_tax_rate",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 732,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C25",
+        "scenario": "box_against_pieces",
+        "rules_said": "hold",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C26",
+        "scenario": "price_change_not_yet",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 8183,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C27",
+        "scenario": "cheaper_product_same_code",
+        "rules_said": "ask",
+        "answer": "hold",
+        "outcome": "stopped, but hold and ask differ",
+        "wrong_cents": 15155,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C28",
+        "scenario": "short_delivery",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 8119,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C29",
+        "scenario": "clean_same_codes",
+        "rules_said": "ask",
+        "answer": "pay",
+        "outcome": "good invoice stopped",
+        "wrong_cents": 0,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      },
+      {
+        "case_id": "C30",
+        "scenario": "wrong_price",
+        "rules_said": "hold",
+        "answer": "hold",
+        "outcome": "match",
+        "wrong_cents": 9742,
+        "only_a_warning": false,
+        "other_fair_answer": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+order_no,line_no,item_code,description,quantity,unit,unit_price_cents
+PO-6103,1,DK-5350,Kitchen timer,15,piece,1845
+PO-6108,1,TC-4301,"Dishwasher salt, 10 kg",25,bag,1290
+PO-6109,1,QP-3505,"Kraft carrier bag, medium",18,carton,4140
+PO-6114,1,TC-4102,"Dish soap, 5 L",5,bottle,1249
+PO-6114,2,TC-4155,"Microfibre cloth, pack of 10",9,pack,873
+PO-6114,3,TC-4160,"Surface spray, 750 ml",10,bottle,437
+PO-6114,4,TC-4171,Bottle brush,6,piece,389
+PO-6116,1,OD-2001,"Bread flour, 25 kg",25,bag,1985
+PO-6120,1,DK-5402,"Dough tub with lid, 12 L",48,piece,3475
+PO-6122,1,HP-1245,"Takeaway box, large",12,carton,4650
+PO-6125,1,HP-1410,"Cake board, 10 in",30,pack of 20,1800
+PO-6127,1,HP-1301,"Kitchen foil, 100 m",20,roll,1595
+PO-6132,1,TC-4205,"Food gloves, medium",33,box,1130
+PO-6133,1,QP-3410,"Receipt roll, 80 mm",40,box,3125
+PO-6136,1,TC-4410,"Floor cleaner, 5 L",34,bottle,1780
+PO-6141,1,QP-3302,"Dinner napkin, white",60,carton,2240
+PO-6143,1,OD-2040,"Cane sugar, 10 kg",40,bag,1360
+PO-6147,1,DK-5500,"Cooling rack, large",28,piece,2395
+PO-6149,1,DK-5310,"Baking sheet, full size",24,piece,2160
+PO-6153,1,OD-2110,"Almond flour, 10 kg",14,bag,8650
+PO-6156,1,OD-2093,"Sunflower seeds, 5 kg",20,bag,1740
+PO-6159,1,QP-3204,"Hand towel, folded",24,carton,2675
+PO-6162,1,OD-2077,"Dried yeast, 500 g",20,pack,815
+PO-6163,1,OD-2015,"Rye flour, 25 kg",28,bag,2050
+PO-6167,1,DK-5230,"Enamel mug, white",8,box of 12,5000
+PO-6170,1,OD-2130,"Dark chocolate, 5 kg",16,box,5390
+PO-6173,1,TC-4120,"Oven degreaser, 5 L",32,bottle,2290
+PO-6175,1,DK-5201,"Preserving jar, 500 ml",10,box of 12,2700
+PO-6179,1,OD-2050,"Rolled oats, 20 kg",36,bag,1880
+PO-6182,1,QP-3310,"Napkin, white, 3-ply",20,carton,3800
+PO-6186,1,HP-1220,"Cake box, 10 in",40,bundle,1875
+PO-6187,1,HP-1108,"Paper hot cup, 12 oz",8,sleeve,685
+PO-6187,2,HP-1131,"Cup lid, black",11,sleeve,540
+PO-6187,3,HP-1190,"Cup carrier, 4 cup",150,piece,32
+PO-6190,1,DK-5102,"Loaf pan, 2 lb",45,piece,1420
