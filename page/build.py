@@ -2,8 +2,7 @@
 
 Run:  python3 page/build.py                  writes page/index.html
       python3 page/build.py --site FOLDER    also writes FOLDER/index.html for the
-                                             portfolio site, where "All projects"
-                                             is a relative link
+                                             portfolio site
 
 Edit page/template.html, never page/index.html. The page works without a server
 and loads nothing from the internet.
@@ -16,7 +15,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HOME = "https://gokselkacar.github.io/how-i-work/"
+HOME = "https://gokselkacar.github.io/"
 
 # scenario: (short title, which parts of the papers to mark)
 SHOW = {
@@ -276,7 +275,7 @@ def main():
     options = argparse.ArgumentParser(description="Build the page from the data and the results.")
     options.add_argument("--site", type=Path, metavar="FOLDER", help="also write the portfolio site copy here")
     site = options.parse_args().site
-    for folder, home in [(ROOT / "page", HOME)] + ([(site, "../")] if site else []):
+    for folder, home in [(ROOT / "page", HOME)] + ([(site, HOME)] if site else []):
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(page(home), encoding="utf-8")
         print(f"Wrote {folder / 'index.html'}")
