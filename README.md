@@ -4,6 +4,10 @@ I tested ten fixed checks and eight AI models on the same 30 fictional supplier 
 
 ![Nine whole cartons and three crushed ones above a bill that charges for all 12. The part for the crushed cartons says $151.01 too much.](page/share.png)
 
+I also turned this case into a one-minute film made with code. [Watch Twelve](https://gokselkacar.github.io/films/twelve/).
+
+[![A pencilled note on a delivery note says 3 cartons crushed. The picture flies into the 3 and comes out in a real yard with nine cartons and three empty places.](page/twelve.webp)](https://gokselkacar.github.io/films/twelve/)
+
 The bakery sent back three crushed cartons. The supplier still billed it for all 12. My ten fixed checks missed the $151.01 overcharge. Seven of the eight AI models caught it by reading the driver's note.
 
 I wrote the checks to compare each invoice with the order, the delivery note, the bank account on file and the bills already paid. The checks do not read notes or messages.
