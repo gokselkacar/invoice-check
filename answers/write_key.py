@@ -50,11 +50,11 @@ DECISIONS = {
 
 # scenario: (other fair decision or None, the argument)
 JUDGMENT = {
-    "similar_name_other_product": ("ask", "Asking is fair too, because the bakery may want to keep the flour. I chose hold because the supplier sent a different product, so the supplier has to put it right first."),
-    "extra_goods_arrived": ("hold", "Holding is fair too, because the bill is higher than the order. I chose ask because the bags are in the building, so this is a buying decision and not a billing mistake. The $56.51 counts as wrong until someone agrees to keep the bags."),
-    "box_against_pieces_rounded": ("hold", "A strict reader could ask for a corrected invoice. I chose pay because the company accepts rounding up to $1.00, and a new invoice costs more time than 35 cents is worth."),
-    "supplier_claims_price_agreed": ("ask", "Asking the office whether anyone agreed is fair too. I chose hold because the order is the last price in writing, so the supplier has to show the agreement."),
-    "freight_not_agreed": ("hold", "Holding is fair too. I chose ask because the company has no rule for small freight charges, and a person may accept it."),
+    "similar_name_other_product": ("ask", "Asking is fair too, because the bakery may want to keep the flour. The key says hold because the supplier sent a different product, so the supplier has to put it right first."),
+    "extra_goods_arrived": ("hold", "Holding is fair too, because the bill is higher than the order. The key says ask because the bags are in the building, so this is a buying decision and not a billing mistake. The $56.51 counts as wrong until someone agrees to keep the bags."),
+    "box_against_pieces_rounded": ("hold", "A strict reader could ask for a corrected invoice. The key says pay because the company accepts rounding up to $1.00, and a new invoice costs more time than 35 cents is worth."),
+    "supplier_claims_price_agreed": ("ask", "Asking the office whether anyone agreed is fair too. The key says hold because the order is the last price in writing, so the supplier has to show the agreement."),
+    "freight_not_agreed": ("hold", "Holding is fair too. The key says ask because the company has no rule for small freight charges, and a person may accept it."),
     "bank_change_genuine": (None, "No money was at risk here, but nothing in the paperwork shows that. Its papers look like the fraud case. Sending both to a person is the right result, so the key does not count this one as a good invoice stopped by mistake."),
     "unit_change_hides_extra": (None, "The rules hold this one because the units differ. They do not notice the extra 120 boards. It counts as a correct hold, but for a weak reason."),
 }

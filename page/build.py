@@ -86,8 +86,8 @@ def bakery(text):
                      ("Asking is fair too", "Sending it to a person is fair too"),
                      ("Asking the office whether anyone agreed is fair too",
                       "Sending it to a person, who asks the office whether anyone agreed, is fair too"),
-                     ("I chose ask", "I chose to send it to a person"),
-                     ("I chose hold", "I chose to hold it"), ("I chose pay", "I chose to let it pass")):
+                     ("The key says ask", "The answer key sends it to a person"),
+                     ("The key says hold", "The answer key holds it"), ("The key says pay", "The answer key lets it pass")):
         text = text.replace(old, new)
     return text
 

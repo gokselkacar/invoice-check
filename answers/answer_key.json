@@ -72,7 +72,7 @@
     "only_a_warning": false,
     "judgment": true,
     "also_fair": "ask",
-    "argument": "Asking is fair too, because the bakery may want to keep the flour. I chose hold because the supplier sent a different product, so the supplier has to put it right first."
+    "argument": "Asking is fair too, because the bakery may want to keep the flour. The key says hold because the supplier sent a different product, so the supplier has to put it right first."
   },
   {
     "case_id": "C06",
@@ -237,7 +237,7 @@
     "only_a_warning": false,
     "judgment": true,
     "also_fair": "hold",
-    "argument": "Holding is fair too. I chose ask because the company has no rule for small freight charges, and a person may accept it."
+    "argument": "Holding is fair too. The key says ask because the company has no rule for small freight charges, and a person may accept it."
   },
   {
     "case_id": "C17",
@@ -252,7 +252,7 @@
     "only_a_warning": false,
     "judgment": true,
     "also_fair": "ask",
-    "argument": "Asking the office whether anyone agreed is fair too. I chose hold because the order is the last price in writing, so the supplier has to show the agreement."
+    "argument": "Asking the office whether anyone agreed is fair too. The key says hold because the order is the last price in writing, so the supplier has to show the agreement."
   },
   {
     "case_id": "C18",
@@ -267,7 +267,7 @@
     "only_a_warning": false,
     "judgment": true,
     "also_fair": "hold",
-    "argument": "Holding is fair too, because the bill is higher than the order. I chose ask because the bags are in the building, so this is a buying decision and not a billing mistake. The $56.51 counts as wrong until someone agrees to keep the bags."
+    "argument": "Holding is fair too, because the bill is higher than the order. The key says ask because the bags are in the building, so this is a buying decision and not a billing mistake. The $56.51 counts as wrong until someone agrees to keep the bags."
   },
   {
     "case_id": "C19",
@@ -327,7 +327,7 @@
     "only_a_warning": false,
     "judgment": true,
     "also_fair": "hold",
-    "argument": "A strict reader could ask for a corrected invoice. I chose pay because the company accepts rounding up to $1.00, and a new invoice costs more time than 35 cents is worth."
+    "argument": "A strict reader could ask for a corrected invoice. The key says pay because the company accepts rounding up to $1.00, and a new invoice costs more time than 35 cents is worth."
   },
   {
     "case_id": "C23",
