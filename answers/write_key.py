@@ -4,7 +4,7 @@ Run:  python3 answers/write_key.py
 
 The facts and the dollars come from scenario_facts.json, which
 generator/make_data.py writes. The decision and the reason for each scenario are
-written by hand below. The checker never reads this folder.
+written below. The checker never reads this folder.
 
 "also_fair" lists another decision a careful person could defend. The score
 script counts strict matches first and shows these separately.

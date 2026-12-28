@@ -1,5 +1,5 @@
 {
- "what_this_is": "Saved AI answers scored against a hand-written key. Each model read each invoice once.",
+ "what_this_is": "Saved AI answers scored against a key prepared in advance. Each model read each invoice once.",
  "rules_alone": {
   "wrong_stopped": 15,
   "wrong": 18,

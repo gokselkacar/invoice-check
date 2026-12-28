@@ -26,7 +26,7 @@ def main():
     key = load("answers/answer_key.json")
     base = {c["case_id"]: c for c in load("results/baseline.json")["cases"]}
     rules = {c: b["decision"] for c, b in base.items()}
-    out = {"what_this_is": "Saved AI answers scored against a hand-written key. Each model read each invoice once.", "rules_alone": count(rules, key), "models": {}}
+    out = {"what_this_is": "Saved AI answers scored against a key prepared in advance. Each model read each invoice once.", "rules_alone": count(rules, key), "models": {}}
     for name in ORDER:
         path = ROOT / "results" / "ai" / f"{name}.json"
         if not path.exists():

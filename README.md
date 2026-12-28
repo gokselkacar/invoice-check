@@ -10,7 +10,7 @@ I also turned this case into a one-minute film made with code. [Watch Twelve](ht
 
 The bakery sent back three crushed cartons. The supplier still billed it for all 12. My ten fixed checks missed the $151.01 overcharge. Seven of the eight AI models caught it by reading the driver's note.
 
-I wrote the checks to compare each invoice with the order, the delivery note, the bank account on file and the bills already paid. The checks do not read notes or messages.
+The checks compare each invoice with the order, the delivery note, the bank account on file and the bills already paid. The checks do not read notes or messages.
 
 The bakery, its five suppliers, the 30 invoices, the messages, the prices and the bank digits are fictional. A script makes them from a fixed seed. I ran the fixed checks and tested the eight AI models on these records. Nothing was paid. A person would still have to approve every payment.
 
@@ -72,7 +72,7 @@ On 26 December 2026, I ran the first six models in the table online and both Qwe
 
 Each model got the same papers, including every note and message, and a short list of the bakery's rules. It saw neither the results of the fixed checks nor my answers. It chose `pay`, `ask` or `hold`. I counted `ask` and `hold` as stopped. A person would still have to approve every payment.
 
-I made the 30 fictional invoices hard on purpose. I wrote the answers myself, and the rules I gave the models match how I chose those answers. I used clean text. I did not test scanned papers or notes written to trick the AI. These results come from one run on one day.
+I made the 30 fictional invoices hard on purpose. An AI helper wrote the answers, and the rules I gave the models match how those answers were chosen. I used clean text. I did not test scanned papers or notes written to trick the AI. These results come from one run on one day.
 
 ## Run the ten fixed checks yourself
 
@@ -124,7 +124,7 @@ You need your own access to the model. This may cost money and may give differen
 
 - It does not show how often real invoices are wrong. I made the cases hard on purpose, and 30 is a small test.
 - I did not test whether the fixed checks or the AI models catch real fraud or save time. I used clean text. I did not test scanned papers or notes written to trick the AI.
-- I wrote both the invoices and the answers. Nobody else has reviewed them. For five invoices a second answer is also fair. If those count too, the checks agree with the key on 23 of 30.
+- An AI helper wrote both the invoices and the answers. Nobody outside the project has reviewed them. For five invoices a second answer is also fair. If those count too, the checks agree with the key on 23 of 30.
 - $2,739.16 of the stopped money is on two invoices, one from a scammer (C06) and one for goods that never came (C23). The checks only noticed a new bank account and a missing delivery note.
 - Another $872.93 of the stopped money (C13) is for goods still on the way. The bakery would owe that later, so it is early payment and not a loss.
 
